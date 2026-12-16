@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Identificador de Ervas Daninhas do Canavial</title>
+<meta name="description" content="Catálogo de 70 ervas daninhas do canavial com fotos para identificação por comparação visual.">
+<meta name="theme-color" content="#14532d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f3f7f0;color:#1c2a1c}
+header{background:#14532d;color:#fff;padding:18px 16px 12px;position:sticky;top:0;z-index:20}
+header h1{font-size:20px;margin:0 0 4px}header p{margin:0;font-size:13px;opacity:.9}
+nav{display:flex;gap:8px;margin-top:12px}
+nav button{flex:1;padding:11px;border:0;border-radius:10px;background:#ffffff2b;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+nav button.ativo{background:#fff;color:#14532d}
+main{max-width:900px;margin:0 auto;padding:14px 12px 90px}
+.aviso{background:#fef9c3;border:1px solid #eab308;border-radius:12px;padding:12px;font-size:14px;margin-bottom:12px}
+.busca{width:100%;padding:13px;border:1px solid #b9cdb2;border-radius:12px;font-size:16px;margin-bottom:10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.chips button{padding:8px 13px;border-radius:999px;border:1px solid #14532d;background:#fff;color:#14532d;font-weight:600;cursor:pointer}
+.chips button.ativo{background:#14532d;color:#fff}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 5px #0002;display:flex;flex-direction:column}
+.card img{width:100%;height:130px;object-fit:cover;background:#dbe8d4}
+.semfoto{height:130px;display:flex;align-items:center;justify-content:center;background:#e5e7eb;color:#6b7280;font-size:13px;text-align:center;padding:8px}
+.card .info{padding:10px;flex:1}.card h3{margin:0 0 2px;font-size:15px}.card .cien{font-style:italic;color:#4b6350;font-size:13px}
+.card .grupo{font-size:12px;color:#6b7c6b;margin-top:4px}
+.card button{margin:0 10px 10px;padding:10px;border:0;border-radius:9px;background:#16a34a;color:#fff;font-weight:700;cursor:pointer}
+.foto-botoes{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.foto-btn{position:relative;background:#14532d;color:#fff;border-radius:14px;padding:20px 10px;text-align:center;font-weight:700;font-size:16px;overflow:hidden}
+.foto-btn input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+#minha-foto{display:none;position:sticky;top:118px;z-index:15;background:#fff;border-radius:14px;padding:10px;box-shadow:0 2px 10px #0003;margin-bottom:12px}
+#minha-foto img{width:100%;max-height:240px;object-fit:contain;border-radius:10px;background:#eef3ea}
+#minha-foto p{margin:8px 2px 0;font-size:14px}
+dialog{border:0;border-radius:16px;max-width:560px;width:calc(100% - 24px);padding:0;max-height:90vh;overflow:auto}
+dialog::backdrop{background:#0009}
+.ficha img{width:100%;max-height:320px;object-fit:cover}
+.ficha .corpo{padding:16px}.ficha h2{margin:0 0 2px}.ficha .cien{font-style:italic;color:#4b6350}
+.ficha table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+.ficha td{padding:7px 4px;border-bottom:1px solid #e5e7eb;vertical-align:top}.ficha td:first-child{font-weight:700;width:130px;color:#14532d}
+.credito{font-size:12px;color:#6b7280;word-break:break-all}
+.fechar{width:100%;padding:13px;border:0;background:#14532d;color:#fff;font-weight:700;font-size:16px;cursor:pointer}
+#instalar{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#16a34a;color:#fff;border:0;border-radius:999px;padding:14px 20px;font-weight:800;font-size:16px;box-shadow:0 4px 16px #0005;cursor:pointer}
+.oculto{display:none}.contagem{font-size:13px;color:#4b6350;margin:0 0 10px}
+footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
+</style>
+</head>
+<body>
+<header>
+<h1>🌿 Ervas Daninhas do Canavial</h1>
+<p>70 espécies com foto para comparar e identificar</p>
+<nav>
+<button id="tab-identificar" class="ativo">📷 Identificar</button>
+<button id="tab-catalogo">📖 Catálogo</button>
+</nav>
+</header>
+<main>
+<section id="tela-identificar">
+<div class="aviso"><strong>Como funciona:</strong> tire ou escolha uma foto da planta e compare com as fotos do catálogo abaixo, filtrando pelo tipo de folha. Aqui a identificação é por <strong>comparação visual</strong> — o reconhecimento automático por foto fica no app do Muse. Este guia é só de identificação: não recomenda herbicida nem dose.</div>
+<div class="foto-botoes">
+<div class="foto-btn">📷 Tirar foto<input type="file" accept="image/*" capture="environment" id="input-camera" aria-label="Tirar foto"></div>
+<div class="foto-btn">🖼️ Escolher da galeria<input type="file" accept="image/*" id="input-galeria" aria-label="Escolher da galeria"></div>
+</div>
+<div id="minha-foto"><img id="minha-foto-img" alt="Foto da planta que você enviou"><p><strong>Sua foto.</strong> Compare com as espécies abaixo e toque em <strong>“É essa”</strong> na que for igual.</p></div>
+</section>
+<section id="tela-catalogo" class="oculto">
+<div class="aviso">Catálogo completo das 70 espécies. Toque numa espécie para ver a ficha completa.</div>
+</section>
+<input class="busca" id="busca" type="search" placeholder="🔎 Buscar por nome popular ou científico…">
+<div class="chips" id="filtros-grupo"></div>
+<div class="chips" id="filtros-ciclo"></div>
+<p class="contagem" id="contagem"></p>
+<div class="grade" id="grade"></div>
+<footer>Fotos com licença livre (CC0 / CC BY / CC BY-SA) — autor e licença na ficha de cada espécie.</footer>
+</main>
+<dialog id="ficha-dialog"><div class="ficha" id="ficha"></div></dialog>
+<button id="instalar">📲 Instalar o aplicativo</button>
+<script>
+let especies=[], grupoAtivo="Todos", cicloAtivo="Todos", modo="identificar";
+const $=id=>document.getElementById(id);
+const norm=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function chips(el,valores,ativo,cb){el.innerHTML="";valores.forEach(v=>{const b=document.createElement("button");b.textContent=v;if(v===ativo)b.className="ativo";b.onclick=()=>cb(v);el.appendChild(b);});}
+function renderFiltros(){
+  chips($("filtros-grupo"),["Todos","Folhas estreitas (gramíneas)","Folhas largas","Ciperáceas e outras"],grupoAtivo,v=>{grupoAtivo=v;renderFiltros();render();});
+  chips($("filtros-ciclo"),["Todos","Anual","Perene","Anual/Perene"],cicloAtivo,v=>{cicloAtivo=v;renderFiltros();render();});
+}
+function render(){
+  const q=norm($("busca").value);
+  const lista=especies.filter(e=>(grupoAtivo==="Todos"||e.grupo===grupoAtivo)&&(cicloAtivo==="Todos"||e.ciclo===cicloAtivo)&&(!q||norm(e.popular+" "+e.outros+" "+e.cientifico+" "+e.familia).includes(q)));
+  $("contagem").textContent=lista.length+" espécie(s)";
+  $("grade").innerHTML=lista.map(e=>`<div class="card">${e.img?`<img loading="lazy" src="${e.img}" alt="${e.popular}">`:`<div class="semfoto">Sem foto licenciada</div>`}
+    <div class="info"><h3>${e.n}. ${e.popular}</h3><div class="cien">${e.cientifico}</div><div class="grupo">${e.grupo} · ${e.ciclo}</div></div>
+    <button onclick="abrirFicha(${e.n})">${modo==="identificar"?"✅ É essa":"Ver ficha"}</button></div>`).join("")||"<p>Nenhuma espécie encontrada com esse filtro.</p>";
+}
+function abrirFicha(n){
+  const e=especies.find(x=>x.n===n); if(!e)return;
+  $("ficha").innerHTML=`${e.img?`<img src="${e.img}" alt="${e.popular}">`:`<div class="semfoto">Sem foto licenciada</div>`}
+  <div class="corpo"><h2>${e.n}. ${e.popular}</h2><div class="cien">${e.cientifico}</div>
+  <table>
+  <tr><td>Outros nomes</td><td>${e.outros||"—"}</td></tr>
+  <tr><td>Família</td><td>${e.familia}</td></tr>
+  <tr><td>Grupo</td><td>${e.grupo}</td></tr>
+  <tr><td>Ciclo</td><td>${e.ciclo}</td></tr>
+  <tr><td>Observação</td><td>${e.obs||"—"}</td></tr>
+  </table>
+  ${e.credito?`<p class="credito">Foto: ${e.credito}<br><a href="${e.fonte}" target="_blank" rel="noopener">${e.fonte}</a></p>`:""}
+  <p class="credito">Identificação por comparação visual. Sem recomendação de herbicida ou dose.</p></div>
+  <button class="fechar" onclick="document.getElementById('ficha-dialog').close()">Fechar</button>`;
+  $("ficha-dialog").showModal();
+}
+function trocarModo(m){modo=m;$("tab-identificar").classList.toggle("ativo",m==="identificar");$("tab-catalogo").classList.toggle("ativo",m==="catalogo");
+  $("tela-identificar").classList.toggle("oculto",m!=="identificar");$("tela-catalogo").classList.toggle("oculto",m!=="catalogo");render();}
+$("tab-identificar").onclick=()=>trocarModo("identificar");
+$("tab-catalogo").onclick=()=>trocarModo("catalogo");
+$("busca").oninput=render;
+function mostrarFoto(input){const f=input.files&&input.files[0];if(!f)return;const url=URL.createObjectURL(f);
+  $("minha-foto-img").src=url;$("minha-foto").style.display="block";
+  $("minha-foto").scrollIntoView({behavior:"smooth",block:"start"});}
+$("input-camera").onchange=e=>mostrarFoto(e.target);
+$("input-galeria").onchange=e=>mostrarFoto(e.target);
+fetch("data.json").then(r=>r.json()).then(d=>{especies=d;renderFiltros();render();})
+  .catch(()=>{$("grade").innerHTML="<p>Não foi possível carregar o catálogo. Verifique a conexão e recarregue.</p>";});
+// Instalar em um toque
+let promptInstalar=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();promptInstalar=e;$("instalar").style.display="block";});
+$("instalar").onclick=()=>{if(!promptInstalar)return;promptInstalar.prompt();promptInstalar.userChoice.then(()=>{promptInstalar=null;$("instalar").style.display="none";});};
+window.addEventListener("appinstalled",()=>{$("instalar").style.display="none";});
+if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{});}
+</script>
+</body>
+</html>
