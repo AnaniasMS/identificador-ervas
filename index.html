@@ -24,7 +24,12 @@ main{max-width:900px;margin:0 auto;padding:14px 12px 90px}
 .chips button.ativo{background:#14532d;color:#fff}
 .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
 .card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 5px #0002;display:flex;flex-direction:column}
-.card img{width:100%;height:130px;object-fit:cover;background:#dbe8d4}
+.card img{width:100%;height:130px;object-fit:cover;background:#dbe8d4;cursor:pointer}
+.foto-wrap{position:relative}.foto-nav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;border-radius:50%;background:#000a;color:#fff;font-size:20px;cursor:pointer;line-height:1}
+.foto-nav.ant{left:6px}.foto-nav.prox{right:6px}.foto-cont{position:absolute;right:6px;bottom:6px;background:#000a;color:#fff;font-size:12px;padding:2px 8px;border-radius:999px}
+.galeria{position:relative;background:#dbe8d4}.galeria>img{width:100%;height:320px;object-fit:cover;display:block}
+.minis{display:flex;gap:8px;padding:10px;overflow-x:auto;background:#eef3ea}.minis button{border:3px solid transparent;border-radius:10px;padding:0;background:none;cursor:pointer;flex:0 0 auto}
+.minis button.ativa{border-color:#16a34a}.minis img{width:72px;height:56px;object-fit:cover;border-radius:7px;display:block}
 .semfoto{height:130px;display:flex;align-items:center;justify-content:center;background:#e5e7eb;color:#6b7280;font-size:13px;text-align:center;padding:8px}
 .card .info{padding:10px;flex:1}.card h3{margin:0 0 2px;font-size:15px}.card .cien{font-style:italic;color:#4b6350;font-size:13px}
 .card .grupo{font-size:12px;color:#6b7c6b;margin-top:4px}
@@ -51,7 +56,7 @@ footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
 <body>
 <header>
 <h1>🌿 Ervas Daninhas do Canavial</h1>
-<p>70 espécies com foto para comparar e identificar</p>
+<p>70 espécies · 278 fotos de referência para comparar e identificar</p>
 <nav>
 <button id="tab-identificar" class="ativo">📷 Identificar</button>
 <button id="tab-catalogo">📖 Catálogo</button>
@@ -59,7 +64,7 @@ footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
 </header>
 <main>
 <section id="tela-identificar">
-<div class="aviso"><strong>Como funciona:</strong> tire ou escolha uma foto da planta e compare com as fotos do catálogo abaixo, filtrando pelo tipo de folha. Aqui a identificação é por <strong>comparação visual</strong> — o reconhecimento automático por foto fica no app do Muse. Este guia é só de identificação: não recomenda herbicida nem dose.</div>
+<div class="aviso"><strong>Como funciona:</strong> tire ou escolha uma foto da planta e compare com as fotos do catálogo abaixo (use ‹ › em cada espécie para trocar a foto de referência), filtrando pelo tipo de folha. Aqui a identificação é por <strong>comparação visual</strong> — o reconhecimento automático por foto fica no app do Muse. Este guia é só de identificação: não recomenda herbicida nem dose.</div>
 <div class="foto-botoes">
 <div class="foto-btn">📷 Tirar foto<input type="file" accept="image/*" capture="environment" id="input-camera" aria-label="Tirar foto"></div>
 <div class="foto-btn">🖼️ Escolher da galeria<input type="file" accept="image/*" id="input-galeria" aria-label="Escolher da galeria"></div>
@@ -74,12 +79,13 @@ footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
 <div class="chips" id="filtros-ciclo"></div>
 <p class="contagem" id="contagem"></p>
 <div class="grade" id="grade"></div>
-<footer>Fotos com licença livre (CC0 / CC BY / CC BY-SA) — autor e licença na ficha de cada espécie.</footer>
+<footer>Banco com 278 fotos de licença livre (CC0 / CC BY / CC BY-SA) — autor, licença e fonte de cada foto na ficha. As fotos carregam conforme você abre e ficam guardadas no aparelho para uso offline.</footer>
 </main>
 <dialog id="ficha-dialog"><div class="ficha" id="ficha"></div></dialog>
 <button id="instalar">📲 Instalar o aplicativo</button>
 <script>
-let especies=[], grupoAtivo="Todos", cicloAtivo="Todos", modo="identificar";
+let especies=[], grupoAtivo="Todos", cicloAtivo="Todos", modo="identificar", fotoCard={}, fichaAtual=null, fotoFicha=0;
+function trocarFotoCard(n,d){const e=especies.find(x=>x.n===n);if(!e||!e.fotos)return;fotoCard[n]=((fotoCard[n]||0)+d+e.fotos.length)%e.fotos.length;render();}
 const $=id=>document.getElementById(id);
 const norm=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function chips(el,valores,ativo,cb){el.innerHTML="";valores.forEach(v=>{const b=document.createElement("button");b.textContent=v;if(v===ativo)b.className="ativo";b.onclick=()=>cb(v);el.appendChild(b);});}
@@ -91,13 +97,21 @@ function render(){
   const q=norm($("busca").value);
   const lista=especies.filter(e=>(grupoAtivo==="Todos"||e.grupo===grupoAtivo)&&(cicloAtivo==="Todos"||e.ciclo===cicloAtivo)&&(!q||norm(e.popular+" "+e.outros+" "+e.cientifico+" "+e.familia).includes(q)));
   $("contagem").textContent=lista.length+" espécie(s)";
-  $("grade").innerHTML=lista.map(e=>`<div class="card">${e.img?`<img loading="lazy" src="${e.img}" alt="${e.popular}">`:`<div class="semfoto">Sem foto licenciada</div>`}
-    <div class="info"><h3>${e.n}. ${e.popular}</h3><div class="cien">${e.cientifico}</div><div class="grupo">${e.grupo} · ${e.ciclo}</div></div>
-    <button onclick="abrirFicha(${e.n})">${modo==="identificar"?"✅ É essa":"Ver ficha"}</button></div>`).join("")||"<p>Nenhuma espécie encontrada com esse filtro.</p>";
+  $("grade").innerHTML=lista.map(e=>{const f=e.fotos||[];const i=fotoCard[e.n]||0;return `<div class="card">${f.length?`<div class="foto-wrap"><img loading="lazy" src="${f[i].mini}" alt="${e.popular} — foto ${i+1} de ${f.length}" onclick="abrirFicha(${e.n},${i})">${f.length>1?`<button class="foto-nav ant" aria-label="Foto anterior" onclick="trocarFotoCard(${e.n},-1)">‹</button><button class="foto-nav prox" aria-label="Próxima foto" onclick="trocarFotoCard(${e.n},1)">›</button><span class="foto-cont">📷 ${i+1}/${f.length}</span>`:""}</div>`:`<div class="semfoto">Sem foto licenciada</div>`}
+    <div class="info"><h3>${e.n}. ${e.popular}</h3><div class="cien">${e.cientifico}</div><div class="grupo">${e.grupo} · ${e.ciclo}${f.length?` · ${f.length} foto(s)`:""}</div></div>
+    <button onclick="abrirFicha(${e.n},${i})">${modo==="identificar"?"✅ É essa":"Ver ficha"}</button></div>`}).join("")||"<p>Nenhuma espécie encontrada com esse filtro.</p>";
 }
-function abrirFicha(n){
+function abrirFicha(n,i){
   const e=especies.find(x=>x.n===n); if(!e)return;
-  $("ficha").innerHTML=`${e.img?`<img src="${e.img}" alt="${e.popular}">`:`<div class="semfoto">Sem foto licenciada</div>`}
+  fichaAtual=n; fotoFicha=(typeof i==="number")?i:(fotoCard[n]||0); renderFicha();
+  if(!$("ficha-dialog").open)$("ficha-dialog").showModal();
+}
+function trocarFotoFicha(d){const e=especies.find(x=>x.n===fichaAtual);if(!e)return;fotoFicha=(fotoFicha+d+e.fotos.length)%e.fotos.length;fotoCard[fichaAtual]=fotoFicha;renderFicha();}
+function irFotoFicha(i){fotoFicha=i;fotoCard[fichaAtual]=i;renderFicha();}
+function renderFicha(){
+  const e=especies.find(x=>x.n===fichaAtual); if(!e)return;
+  const f=e.fotos||[]; const atual=f[fotoFicha];
+  $("ficha").innerHTML=`${atual?`<div class="galeria"><img src="${atual.src}" alt="${e.popular} — foto ${fotoFicha+1} de ${f.length}">${f.length>1?`<button class="foto-nav ant" aria-label="Foto anterior" onclick="trocarFotoFicha(-1)">‹</button><button class="foto-nav prox" aria-label="Próxima foto" onclick="trocarFotoFicha(1)">›</button><span class="foto-cont">foto ${fotoFicha+1} de ${f.length}</span>`:""}</div>${f.length>1?`<div class="minis">${f.map((x,j)=>`<button class="${j===fotoFicha?"ativa":""}" onclick="irFotoFicha(${j})" aria-label="Ver foto ${j+1}"><img loading="lazy" src="${x.mini}" alt=""></button>`).join("")}</div>`:""}`:`<div class="semfoto">Sem foto licenciada</div>`}
   <div class="corpo"><h2>${e.n}. ${e.popular}</h2><div class="cien">${e.cientifico}</div>
   <table>
   <tr><td>Outros nomes</td><td>${e.outros||"—"}</td></tr>
@@ -106,10 +120,9 @@ function abrirFicha(n){
   <tr><td>Ciclo</td><td>${e.ciclo}</td></tr>
   <tr><td>Observação</td><td>${e.obs||"—"}</td></tr>
   </table>
-  ${e.credito?`<p class="credito">Foto: ${e.credito}<br><a href="${e.fonte}" target="_blank" rel="noopener">${e.fonte}</a></p>`:""}
+  ${atual?`<p class="credito">Foto ${fotoFicha+1} de ${f.length}${atual.parte?` · ${atual.parte}`:""}: ${atual.credito}<br><a href="${atual.fonte}" target="_blank" rel="noopener">${atual.fonte}</a></p>`:""}
   <p class="credito">Identificação por comparação visual. Sem recomendação de herbicida ou dose.</p></div>
   <button class="fechar" onclick="document.getElementById('ficha-dialog').close()">Fechar</button>`;
-  $("ficha-dialog").showModal();
 }
 function trocarModo(m){modo=m;$("tab-identificar").classList.toggle("ativo",m==="identificar");$("tab-catalogo").classList.toggle("ativo",m==="catalogo");
   $("tela-identificar").classList.toggle("oculto",m!=="identificar");$("tela-catalogo").classList.toggle("oculto",m!=="catalogo");render();}
