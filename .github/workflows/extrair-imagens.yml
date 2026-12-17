@@ -1,0 +1,48 @@
+name: Extrair imagens temporario
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extrair pasta imagens do zip e commitar
+        run: |
+          set -euo pipefail
+          ZIP="identificador-ervas-banco-imagens.zip"
+          rm -rf /tmp/site
+          mkdir -p /tmp/site
+          unzip -q "$ZIP" -d /tmp/site
+          echo "Estrutura extraida (maxdepth 3):"
+          find /tmp/site -maxdepth 3 | sort | head -n 120
+          IMGDIR=$(find /tmp/site -type d -name imagens -printf '%d %p\n' | sort -n | head -n 1 | cut -d' ' -f2-)
+          echo "Pasta imagens localizada em: $IMGDIR"
+          test -n "$IMGDIR"
+          rm -rf imagens img
+          mkdir -p imagens
+          cp -a "$IMGDIR"/. imagens/
+          find imagens -name .DS_Store -delete
+          rm -f "$ZIP"
+          TOTAL=$(find imagens -type f | wc -l)
+          PASTAS=$(find imagens -mindepth 1 -maxdepth 1 -type d | wc -l)
+          JPGS=$(find imagens -type f -iname '*.jpg' | wc -l)
+          echo "TOTAL_ARQUIVOS_IMAGENS=$TOTAL"
+          echo "PASTAS_ESPECIES=$PASTAS"
+          echo "TOTAL_JPG=$JPGS"
+          ls -l imagens/manifesto.json || echo "manifesto.json nao encontrado na raiz de imagens/"
+          echo "Primeiros arquivos:"
+          find imagens -type f | sort | head -n 60
+          {
+            echo "### Extracao de imagens"
+            echo "- Arquivos em imagens/: $TOTAL"
+            echo "- Pastas de especies: $PASTAS"
+            echo "- Arquivos JPG: $JPGS"
+          } >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short | head -n 80
+          git commit -m "Banco de imagens robusto: 278 fotos de referência"
+          git push
