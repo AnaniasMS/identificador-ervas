@@ -1,0 +1,3903 @@
+{
+ "gerado": "2026-12-16",
+ "descricao": "Banco de imagens de referência do Identificador de Ervas Daninhas do Canavial. Fotos com licença livre verificável (CC0/CC BY/CC BY-SA); autor, licença e fonte por foto.",
+ "especies": [
+  {
+   "n": 1,
+   "popular": "Capim-colonião",
+   "cientifico": "Panicum maximum",
+   "slug": "01-panicum-maximum",
+   "fotos": [
+    {
+     "arquivo": "imagens/01-panicum-maximum/01.jpg",
+     "miniatura": "imagens/01-panicum-maximum/01-mini.jpg",
+     "autor": "kevinfaccenda",
+     "licenca": "CC BY",
+     "credito": "kevinfaccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/120603861",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/01-panicum-maximum/02.jpg",
+     "miniatura": "imagens/01-panicum-maximum/02-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/190838758",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/01-panicum-maximum/03.jpg",
+     "miniatura": "imagens/01-panicum-maximum/03-mini.jpg",
+     "autor": "Patrícia Mees",
+     "licenca": "CC BY",
+     "credito": "Patrícia Mees · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/210955393",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/01-panicum-maximum/04.jpg",
+     "miniatura": "imagens/01-panicum-maximum/04-mini.jpg",
+     "autor": "Rosemary Harrison",
+     "licenca": "CC BY-SA",
+     "credito": "Rosemary Harrison · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/86411138",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 378
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "popular": "Capim-braquiária",
+   "cientifico": "Brachiaria decumbens",
+   "slug": "02-brachiaria-decumbens",
+   "fotos": [
+    {
+     "arquivo": "imagens/02-brachiaria-decumbens/01.jpg",
+     "miniatura": "imagens/02-brachiaria-decumbens/01-mini.jpg",
+     "autor": "Scott W. Gavins",
+     "licenca": "CC BY 4.0",
+     "credito": "Scott W. Gavins · CC BY 4.0 · GBIF/iNaturalist",
+     "fonte": "https://www.gbif.org/occurrence/search?scientificName=Urochloa%20decumbens",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/02-brachiaria-decumbens/02.jpg",
+     "miniatura": "imagens/02-brachiaria-decumbens/02-mini.jpg",
+     "autor": "Harry Rose from South West Rocks, Australia",
+     "licenca": "CC BY 2.0",
+     "credito": "Harry Rose from South West Rocks, Australia · CC BY 2.0 · Wikimedia Commons",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Urochloa_decumbens_habit1_(7429391482).jpg",
+     "origem": "Wikimedia Commons",
+     "parte": "planta inteira",
+     "largura": 800,
+     "altura": 532
+    },
+    {
+     "arquivo": "imagens/02-brachiaria-decumbens/03.jpg",
+     "miniatura": "imagens/02-brachiaria-decumbens/03-mini.jpg",
+     "autor": "Harry Rose from South West Rocks, Australia",
+     "licenca": "CC BY 2.0",
+     "credito": "Harry Rose from South West Rocks, Australia · CC BY 2.0 · Wikimedia Commons",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Urochloa_decumbens_ligule1_(7429388794).jpg",
+     "origem": "Wikimedia Commons",
+     "parte": "folha/lígula",
+     "largura": 592,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/02-brachiaria-decumbens/04.jpg",
+     "miniatura": "imagens/02-brachiaria-decumbens/04-mini.jpg",
+     "autor": "Btcpg",
+     "licenca": "CC BY-SA 3.0",
+     "credito": "Btcpg · CC BY-SA 3.0 · Wikimedia Commons",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Arachis_pintoi_and_Brachiaria_grass_north_Queensland.jpg",
+     "origem": "Wikimedia Commons",
+     "parte": null,
+     "largura": 800,
+     "altura": 548
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "popular": "Braquiarão",
+   "cientifico": "Brachiaria brizantha",
+   "slug": "03-brachiaria-brizantha",
+   "fotos": [
+    {
+     "arquivo": "imagens/03-brachiaria-brizantha/01.jpg",
+     "miniatura": "imagens/03-brachiaria-brizantha/01-mini.jpg",
+     "autor": "ventomar",
+     "licenca": "CC BY-SA",
+     "credito": "ventomar · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/264866054",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/03-brachiaria-brizantha/02.jpg",
+     "miniatura": "imagens/03-brachiaria-brizantha/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/65603397",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/03-brachiaria-brizantha/03.jpg",
+     "miniatura": "imagens/03-brachiaria-brizantha/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/65601528",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/03-brachiaria-brizantha/04.jpg",
+     "miniatura": "imagens/03-brachiaria-brizantha/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/190408692",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "popular": "Capim-marmelada",
+   "cientifico": "Brachiaria plantaginea",
+   "slug": "04-brachiaria-plantaginea",
+   "fotos": [
+    {
+     "arquivo": "imagens/04-brachiaria-plantaginea/01.jpg",
+     "miniatura": "imagens/04-brachiaria-plantaginea/01-mini.jpg",
+     "autor": "kevinfaccenda",
+     "licenca": "CC BY",
+     "credito": "kevinfaccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/145711700",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 467
+    },
+    {
+     "arquivo": "imagens/04-brachiaria-plantaginea/02.jpg",
+     "miniatura": "imagens/04-brachiaria-plantaginea/02-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/145711681",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/04-brachiaria-plantaginea/03.jpg",
+     "miniatura": "imagens/04-brachiaria-plantaginea/03-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/145711671",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/04-brachiaria-plantaginea/04.jpg",
+     "miniatura": "imagens/04-brachiaria-plantaginea/04-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/143993402",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "popular": "Capim-colchão",
+   "cientifico": "Digitaria horizontalis",
+   "slug": "05-digitaria-horizontalis",
+   "fotos": [
+    {
+     "arquivo": "imagens/05-digitaria-horizontalis/01.jpg",
+     "miniatura": "imagens/05-digitaria-horizontalis/01-mini.jpg",
+     "autor": "Naturalis Biodiversity Center",
+     "licenca": "CC0",
+     "credito": "Naturalis Biodiversity Center · CC0 · GBIF/Naturalis",
+     "fonte": "https://www.gbif.org/occurrence/search?scientificName=Digitaria%20horizontalis",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 417,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/05-digitaria-horizontalis/02.jpg",
+     "miniatura": "imagens/05-digitaria-horizontalis/02-mini.jpg",
+     "autor": "Meise Botanic Garden",
+     "licenca": "CC BY",
+     "credito": "Meise Botanic Garden · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/4876330472",
+     "origem": "GBIF",
+     "parte": "exsicata (herbário)",
+     "largura": 532,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/05-digitaria-horizontalis/03.jpg",
+     "miniatura": "imagens/05-digitaria-horizontalis/03-mini.jpg",
+     "autor": "Meise Botanic Garden",
+     "licenca": "CC BY",
+     "credito": "Meise Botanic Garden · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/2243152791",
+     "origem": "GBIF",
+     "parte": "exsicata (herbário)",
+     "largura": 561,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/05-digitaria-horizontalis/04.jpg",
+     "miniatura": "imagens/05-digitaria-horizontalis/04-mini.jpg",
+     "autor": "Meise Botanic Garden",
+     "licenca": "CC BY",
+     "credito": "Meise Botanic Garden · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/2243200477",
+     "origem": "GBIF",
+     "parte": "exsicata (herbário)",
+     "largura": 533,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "popular": "Capim-amargoso",
+   "cientifico": "Digitaria insularis",
+   "slug": "06-digitaria-insularis",
+   "fotos": [
+    {
+     "arquivo": "imagens/06-digitaria-insularis/01.jpg",
+     "miniatura": "imagens/06-digitaria-insularis/01-mini.jpg",
+     "autor": "gambolingquail",
+     "licenca": "CC0",
+     "credito": "gambolingquail · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/329357123",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 467
+    },
+    {
+     "arquivo": "imagens/06-digitaria-insularis/02.jpg",
+     "miniatura": "imagens/06-digitaria-insularis/02-mini.jpg",
+     "autor": "Sue Carnahan",
+     "licenca": "CC BY",
+     "credito": "Sue Carnahan · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/260062815",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/06-digitaria-insularis/03.jpg",
+     "miniatura": "imagens/06-digitaria-insularis/03-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/138074722",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/06-digitaria-insularis/04.jpg",
+     "miniatura": "imagens/06-digitaria-insularis/04-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/150554451",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "popular": "Capim-pé-de-galinha",
+   "cientifico": "Eleusine indica",
+   "slug": "07-eleusine-indica",
+   "fotos": [
+    {
+     "arquivo": "imagens/07-eleusine-indica/01.jpg",
+     "miniatura": "imagens/07-eleusine-indica/01-mini.jpg",
+     "autor": "duarte",
+     "licenca": "CC BY",
+     "credito": "duarte · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/323441670",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/07-eleusine-indica/02.jpg",
+     "miniatura": "imagens/07-eleusine-indica/02-mini.jpg",
+     "autor": "Duarte Frade",
+     "licenca": "CC BY",
+     "credito": "Duarte Frade · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/309759851",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/07-eleusine-indica/03.jpg",
+     "miniatura": "imagens/07-eleusine-indica/03-mini.jpg",
+     "autor": "Douglas Goldman",
+     "licenca": "CC BY-SA",
+     "credito": "Douglas Goldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/50105415",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 536
+    },
+    {
+     "arquivo": "imagens/07-eleusine-indica/04.jpg",
+     "miniatura": "imagens/07-eleusine-indica/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/106592098",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 791
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "popular": "Capim-carrapicho",
+   "cientifico": "Cenchrus echinatus",
+   "slug": "08-cenchrus-echinatus",
+   "fotos": [
+    {
+     "arquivo": "imagens/08-cenchrus-echinatus/01.jpg",
+     "miniatura": "imagens/08-cenchrus-echinatus/01-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/401309596",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/08-cenchrus-echinatus/02.jpg",
+     "miniatura": "imagens/08-cenchrus-echinatus/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/207708630",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/08-cenchrus-echinatus/03.jpg",
+     "miniatura": "imagens/08-cenchrus-echinatus/03-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/387402817",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/08-cenchrus-echinatus/04.jpg",
+     "miniatura": "imagens/08-cenchrus-echinatus/04-mini.jpg",
+     "autor": "Douglas Goldman",
+     "licenca": "CC BY-SA",
+     "credito": "Douglas Goldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/145821132",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 536,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "popular": "Grama-seda",
+   "cientifico": "Cynodon dactylon",
+   "slug": "09-cynodon-dactylon",
+   "fotos": [
+    {
+     "arquivo": "imagens/09-cynodon-dactylon/01.jpg",
+     "miniatura": "imagens/09-cynodon-dactylon/01-mini.jpg",
+     "autor": "zinogre",
+     "licenca": "CC BY-SA",
+     "credito": "zinogre · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/83086192",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 485
+    },
+    {
+     "arquivo": "imagens/09-cynodon-dactylon/02.jpg",
+     "miniatura": "imagens/09-cynodon-dactylon/02-mini.jpg",
+     "autor": "Nova Patch",
+     "licenca": "CC BY-SA",
+     "credito": "Nova Patch · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/66865052",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/09-cynodon-dactylon/03.jpg",
+     "miniatura": "imagens/09-cynodon-dactylon/03-mini.jpg",
+     "autor": "Alexis Tinker-Tsavalas",
+     "licenca": "CC BY",
+     "credito": "Alexis Tinker-Tsavalas · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/53947002",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 601
+    },
+    {
+     "arquivo": "imagens/09-cynodon-dactylon/04.jpg",
+     "miniatura": "imagens/09-cynodon-dactylon/04-mini.jpg",
+     "autor": "Tony Rebelo",
+     "licenca": "CC BY-SA",
+     "credito": "Tony Rebelo · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/19953867",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "popular": "Capim-camalote",
+   "cientifico": "Rottboellia cochinchinensis",
+   "slug": "10-rottboellia-cochinchinensis",
+   "fotos": [
+    {
+     "arquivo": "imagens/10-rottboellia-cochinchinensis/01.jpg",
+     "miniatura": "imagens/10-rottboellia-cochinchinensis/01-mini.jpg",
+     "autor": "leaf0605",
+     "licenca": "CC0",
+     "credito": "leaf0605 · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/103731107",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/10-rottboellia-cochinchinensis/02.jpg",
+     "miniatura": "imagens/10-rottboellia-cochinchinensis/02-mini.jpg",
+     "autor": "Roland Muench",
+     "licenca": "CC BY",
+     "credito": "Roland Muench · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/202217595",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 533
+    },
+    {
+     "arquivo": "imagens/10-rottboellia-cochinchinensis/03.jpg",
+     "miniatura": "imagens/10-rottboellia-cochinchinensis/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/60273646",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/10-rottboellia-cochinchinensis/04.jpg",
+     "miniatura": "imagens/10-rottboellia-cochinchinensis/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/329069347",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "popular": "Capim-massambará",
+   "cientifico": "Sorghum halepense",
+   "slug": "11-sorghum-halepense",
+   "fotos": [
+    {
+     "arquivo": "imagens/11-sorghum-halepense/01.jpg",
+     "miniatura": "imagens/11-sorghum-halepense/01-mini.jpg",
+     "autor": "plucian",
+     "licenca": "CC0",
+     "credito": "plucian · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/241957517",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 394
+    },
+    {
+     "arquivo": "imagens/11-sorghum-halepense/02.jpg",
+     "miniatura": "imagens/11-sorghum-halepense/02-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/323290440",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/11-sorghum-halepense/03.jpg",
+     "miniatura": "imagens/11-sorghum-halepense/03-mini.jpg",
+     "autor": "Robert Webster",
+     "licenca": "CC BY-SA",
+     "credito": "Robert Webster · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/118752608",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 734
+    },
+    {
+     "arquivo": "imagens/11-sorghum-halepense/04.jpg",
+     "miniatura": "imagens/11-sorghum-halepense/04-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/306316326",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "popular": "Capim-fino",
+   "cientifico": "Brachiaria mutica",
+   "slug": "12-brachiaria-mutica",
+   "fotos": [
+    {
+     "arquivo": "imagens/12-brachiaria-mutica/01.jpg",
+     "miniatura": "imagens/12-brachiaria-mutica/01-mini.jpg",
+     "autor": "vorontsovams",
+     "licenca": "CC0",
+     "credito": "vorontsovams · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/324185196",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/12-brachiaria-mutica/02.jpg",
+     "miniatura": "imagens/12-brachiaria-mutica/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/256567264",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 602
+    },
+    {
+     "arquivo": "imagens/12-brachiaria-mutica/03.jpg",
+     "miniatura": "imagens/12-brachiaria-mutica/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/40639215",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/12-brachiaria-mutica/04.jpg",
+     "miniatura": "imagens/12-brachiaria-mutica/04-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/145782778",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "popular": "Capim-barbicha-de-alemão",
+   "cientifico": "Chloris polydactyla",
+   "slug": "13-chloris-polydactyla",
+   "fotos": [
+    {
+     "arquivo": "imagens/13-chloris-polydactyla/01.jpg",
+     "miniatura": "imagens/13-chloris-polydactyla/01-mini.jpg",
+     "autor": "Scott W. Gavins",
+     "licenca": "CC BY",
+     "credito": "Scott W. Gavins · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/5938029410",
+     "origem": "GBIF",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/13-chloris-polydactyla/02.jpg",
+     "miniatura": "imagens/13-chloris-polydactyla/02-mini.jpg",
+     "autor": "Scott W. Gavins",
+     "licenca": "CC BY",
+     "credito": "Scott W. Gavins · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/5938029410",
+     "origem": "GBIF",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/13-chloris-polydactyla/03.jpg",
+     "miniatura": "imagens/13-chloris-polydactyla/03-mini.jpg",
+     "autor": "Scott W. Gavins",
+     "licenca": "CC BY",
+     "credito": "Scott W. Gavins · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/5938029410",
+     "origem": "GBIF",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/13-chloris-polydactyla/04.jpg",
+     "miniatura": "imagens/13-chloris-polydactyla/04-mini.jpg",
+     "autor": "Lauren McLaurin",
+     "licenca": "CC BY",
+     "credito": "Lauren McLaurin · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/5938030520",
+     "origem": "GBIF",
+     "parte": null,
+     "largura": 409,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "popular": "Capim-favorito",
+   "cientifico": "Rhynchelytrum repens",
+   "slug": "14-rhynchelytrum-repens",
+   "fotos": [
+    {
+     "arquivo": "imagens/14-rhynchelytrum-repens/01.jpg",
+     "miniatura": "imagens/14-rhynchelytrum-repens/01-mini.jpg",
+     "autor": "douggoldman",
+     "licenca": "CC BY-SA",
+     "credito": "douggoldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/146201378",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 469,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/14-rhynchelytrum-repens/02.jpg",
+     "miniatura": "imagens/14-rhynchelytrum-repens/02-mini.jpg",
+     "autor": "Margaret Burger",
+     "licenca": "CC BY-SA",
+     "credito": "Margaret Burger · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/86417106",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/14-rhynchelytrum-repens/03.jpg",
+     "miniatura": "imagens/14-rhynchelytrum-repens/03-mini.jpg",
+     "autor": "潘立傑 LICHIEH_PAN",
+     "licenca": "CC BY",
+     "credito": "潘立傑 LICHIEH_PAN · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/172980223",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 450
+    },
+    {
+     "arquivo": "imagens/14-rhynchelytrum-repens/04.jpg",
+     "miniatura": "imagens/14-rhynchelytrum-repens/04-mini.jpg",
+     "autor": "Eric Knight",
+     "licenca": "CC BY",
+     "credito": "Eric Knight · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/3812900",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 532
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "popular": "Capim-custódio",
+   "cientifico": "Pennisetum setosum",
+   "slug": "15-pennisetum-setosum",
+   "fotos": [
+    {
+     "arquivo": "imagens/15-pennisetum-setosum/01.jpg",
+     "miniatura": "imagens/15-pennisetum-setosum/01-mini.jpg",
+     "autor": "ritagu",
+     "licenca": "CC0",
+     "credito": "ritagu · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/113712814",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/15-pennisetum-setosum/02.jpg",
+     "miniatura": "imagens/15-pennisetum-setosum/02-mini.jpg",
+     "autor": "Zakqary Roy",
+     "licenca": "CC BY",
+     "credito": "Zakqary Roy · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/145946815",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/15-pennisetum-setosum/03.jpg",
+     "miniatura": "imagens/15-pennisetum-setosum/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/144601576",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/15-pennisetum-setosum/04.jpg",
+     "miniatura": "imagens/15-pennisetum-setosum/04-mini.jpg",
+     "autor": "Ong Jyh Seng",
+     "licenca": "CC BY-SA",
+     "credito": "Ong Jyh Seng · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/39433799",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 368
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "popular": "Capim-arroz",
+   "cientifico": "Echinochloa crus-galli",
+   "slug": "16-echinochloa-crus-galli",
+   "fotos": [
+    {
+     "arquivo": "imagens/16-echinochloa-crus-galli/01.jpg",
+     "miniatura": "imagens/16-echinochloa-crus-galli/01-mini.jpg",
+     "autor": "hrosenswdpi",
+     "licenca": "CC0",
+     "credito": "hrosenswdpi · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/336549069",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/16-echinochloa-crus-galli/02.jpg",
+     "miniatura": "imagens/16-echinochloa-crus-galli/02-mini.jpg",
+     "autor": "Stephan Mende",
+     "licenca": "CC BY",
+     "credito": "Stephan Mende · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/407600143",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/16-echinochloa-crus-galli/03.jpg",
+     "miniatura": "imagens/16-echinochloa-crus-galli/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/38747793",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/16-echinochloa-crus-galli/04.jpg",
+     "miniatura": "imagens/16-echinochloa-crus-galli/04-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/300453391",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "popular": "Capim-gengibre",
+   "cientifico": "Paspalum maritimum",
+   "slug": "17-paspalum-maritimum",
+   "fotos": [
+    {
+     "arquivo": "imagens/17-paspalum-maritimum/01.jpg",
+     "miniatura": "imagens/17-paspalum-maritimum/01-mini.jpg",
+     "autor": "guillaume_delaitre",
+     "licenca": "CC BY",
+     "credito": "guillaume_delaitre · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/352951256",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 526,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/17-paspalum-maritimum/02.jpg",
+     "miniatura": "imagens/17-paspalum-maritimum/02-mini.jpg",
+     "autor": "Guillaume Delaitre",
+     "licenca": "CC BY",
+     "credito": "Guillaume Delaitre · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/257627673",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/17-paspalum-maritimum/03.jpg",
+     "miniatura": "imagens/17-paspalum-maritimum/03-mini.jpg",
+     "autor": "Guillaume Delaitre",
+     "licenca": "CC BY",
+     "credito": "Guillaume Delaitre · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/272974849",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 450
+    },
+    {
+     "arquivo": "imagens/17-paspalum-maritimum/04.jpg",
+     "miniatura": "imagens/17-paspalum-maritimum/04-mini.jpg",
+     "autor": "Guillaume Delaitre",
+     "licenca": "CC BY",
+     "credito": "Guillaume Delaitre · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/233829438",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "popular": "Grama-batatais",
+   "cientifico": "Paspalum notatum",
+   "slug": "18-paspalum-notatum",
+   "fotos": [
+    {
+     "arquivo": "imagens/18-paspalum-notatum/01.jpg",
+     "miniatura": "imagens/18-paspalum-notatum/01-mini.jpg",
+     "autor": "douggoldman",
+     "licenca": "CC BY-SA",
+     "credito": "douggoldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/93198087",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 469,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/18-paspalum-notatum/02.jpg",
+     "miniatura": "imagens/18-paspalum-notatum/02-mini.jpg",
+     "autor": "Viacheslav Shalisko",
+     "licenca": "CC BY",
+     "credito": "Viacheslav Shalisko · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/10844549",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/18-paspalum-notatum/03.jpg",
+     "miniatura": "imagens/18-paspalum-notatum/03-mini.jpg",
+     "autor": "Sam Kieschnick",
+     "licenca": "CC BY",
+     "credito": "Sam Kieschnick · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/375282242",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/18-paspalum-notatum/04.jpg",
+     "miniatura": "imagens/18-paspalum-notatum/04-mini.jpg",
+     "autor": "Sam Kieschnick",
+     "licenca": "CC BY",
+     "credito": "Sam Kieschnick · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/29928840",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "popular": "Capim-azedo",
+   "cientifico": "Paspalum conjugatum",
+   "slug": "19-paspalum-conjugatum",
+   "fotos": [
+    {
+     "arquivo": "imagens/19-paspalum-conjugatum/01.jpg",
+     "miniatura": "imagens/19-paspalum-conjugatum/01-mini.jpg",
+     "autor": "joedillon",
+     "licenca": "CC BY",
+     "credito": "joedillon · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/311213657",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 467
+    },
+    {
+     "arquivo": "imagens/19-paspalum-conjugatum/02.jpg",
+     "miniatura": "imagens/19-paspalum-conjugatum/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/115545643",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/19-paspalum-conjugatum/03.jpg",
+     "miniatura": "imagens/19-paspalum-conjugatum/03-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/136504931",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/19-paspalum-conjugatum/04.jpg",
+     "miniatura": "imagens/19-paspalum-conjugatum/04-mini.jpg",
+     "autor": "Jay Horn",
+     "licenca": "CC BY",
+     "credito": "Jay Horn · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/54205158",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 450
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "popular": "Capim-tapete",
+   "cientifico": "Dactyloctenium aegyptium",
+   "slug": "20-dactyloctenium-aegyptium",
+   "fotos": [
+    {
+     "arquivo": "imagens/20-dactyloctenium-aegyptium/01.jpg",
+     "miniatura": "imagens/20-dactyloctenium-aegyptium/01-mini.jpg",
+     "autor": "rmedina",
+     "licenca": "CC BY",
+     "credito": "rmedina · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/97877002",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/20-dactyloctenium-aegyptium/02.jpg",
+     "miniatura": "imagens/20-dactyloctenium-aegyptium/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/31544286",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/20-dactyloctenium-aegyptium/03.jpg",
+     "miniatura": "imagens/20-dactyloctenium-aegyptium/03-mini.jpg",
+     "autor": "Sam Kieschnick",
+     "licenca": "CC BY",
+     "credito": "Sam Kieschnick · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/202446498",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/20-dactyloctenium-aegyptium/04.jpg",
+     "miniatura": "imagens/20-dactyloctenium-aegyptium/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/3375509",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 672
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "popular": "Capim-de-rola",
+   "cientifico": "Eragrostis ciliaris",
+   "slug": "21-eragrostis-ciliaris",
+   "fotos": [
+    {
+     "arquivo": "imagens/21-eragrostis-ciliaris/01.jpg",
+     "miniatura": "imagens/21-eragrostis-ciliaris/01-mini.jpg",
+     "autor": "suecar",
+     "licenca": "CC BY",
+     "credito": "suecar · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/194609854",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/21-eragrostis-ciliaris/02.jpg",
+     "miniatura": "imagens/21-eragrostis-ciliaris/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/307161105",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 799
+    },
+    {
+     "arquivo": "imagens/21-eragrostis-ciliaris/03.jpg",
+     "miniatura": "imagens/21-eragrostis-ciliaris/03-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/362671424",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 601
+    },
+    {
+     "arquivo": "imagens/21-eragrostis-ciliaris/04.jpg",
+     "miniatura": "imagens/21-eragrostis-ciliaris/04-mini.jpg",
+     "autor": "Josiah Londerée",
+     "licenca": "CC BY",
+     "credito": "Josiah Londerée · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/332650420",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 530
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "popular": "Capim-jaraguá",
+   "cientifico": "Hyparrhenia rufa",
+   "slug": "22-hyparrhenia-rufa",
+   "fotos": [
+    {
+     "arquivo": "imagens/22-hyparrhenia-rufa/01.jpg",
+     "miniatura": "imagens/22-hyparrhenia-rufa/01-mini.jpg",
+     "autor": "elawrey",
+     "licenca": "CC BY",
+     "credito": "elawrey · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/51325692",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/22-hyparrhenia-rufa/02.jpg",
+     "miniatura": "imagens/22-hyparrhenia-rufa/02-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/196256275",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/22-hyparrhenia-rufa/03.jpg",
+     "miniatura": "imagens/22-hyparrhenia-rufa/03-mini.jpg",
+     "autor": "Greg Tasney",
+     "licenca": "CC BY-SA",
+     "credito": "Greg Tasney · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/329941838",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/22-hyparrhenia-rufa/04.jpg",
+     "miniatura": "imagens/22-hyparrhenia-rufa/04-mini.jpg",
+     "autor": "Kurt Miller",
+     "licenca": "CC BY-SA",
+     "credito": "Kurt Miller · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/191885514",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "popular": "Apaga-fogo",
+   "cientifico": "Alternanthera tenella",
+   "slug": "23-alternanthera-tenella",
+   "fotos": [
+    {
+     "arquivo": "imagens/23-alternanthera-tenella/01.jpg",
+     "miniatura": "imagens/23-alternanthera-tenella/01-mini.jpg",
+     "autor": "潘立傑 LICHIEH_PAN",
+     "licenca": "CC BY",
+     "credito": "潘立傑 LICHIEH_PAN · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/180360118",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 602
+    },
+    {
+     "arquivo": "imagens/23-alternanthera-tenella/02.jpg",
+     "miniatura": "imagens/23-alternanthera-tenella/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/255983259",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/23-alternanthera-tenella/03.jpg",
+     "miniatura": "imagens/23-alternanthera-tenella/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/62768984",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/23-alternanthera-tenella/04.jpg",
+     "miniatura": "imagens/23-alternanthera-tenella/04-mini.jpg",
+     "autor": "Helio Lourencini",
+     "licenca": "CC BY",
+     "credito": "Helio Lourencini · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/57802168",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "popular": "Caruru-de-mancha",
+   "cientifico": "Amaranthus viridis",
+   "slug": "24-amaranthus-viridis",
+   "fotos": [
+    {
+     "arquivo": "imagens/24-amaranthus-viridis/01.jpg",
+     "miniatura": "imagens/24-amaranthus-viridis/01-mini.jpg",
+     "autor": "whiteoak",
+     "licenca": "CC0",
+     "credito": "whiteoak · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/63280316",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/24-amaranthus-viridis/02.jpg",
+     "miniatura": "imagens/24-amaranthus-viridis/02-mini.jpg",
+     "autor": "renjus box",
+     "licenca": "CC BY",
+     "credito": "renjus box · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/258698418",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 549
+    },
+    {
+     "arquivo": "imagens/24-amaranthus-viridis/03.jpg",
+     "miniatura": "imagens/24-amaranthus-viridis/03-mini.jpg",
+     "autor": "Kevin Faccenda",
+     "licenca": "CC BY",
+     "credito": "Kevin Faccenda · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/149389119",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/24-amaranthus-viridis/04.jpg",
+     "miniatura": "imagens/24-amaranthus-viridis/04-mini.jpg",
+     "autor": "Dan Johnson",
+     "licenca": "CC BY",
+     "credito": "Dan Johnson · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/63914229",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 532
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "popular": "Caruru",
+   "cientifico": "Amaranthus deflexus",
+   "slug": "25-amaranthus-deflexus",
+   "fotos": [
+    {
+     "arquivo": "imagens/25-amaranthus-deflexus/01.jpg",
+     "miniatura": "imagens/25-amaranthus-deflexus/01-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/302125142",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/25-amaranthus-deflexus/02.jpg",
+     "miniatura": "imagens/25-amaranthus-deflexus/02-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/302125837",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/25-amaranthus-deflexus/03.jpg",
+     "miniatura": "imagens/25-amaranthus-deflexus/03-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/302003385",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/25-amaranthus-deflexus/04.jpg",
+     "miniatura": "imagens/25-amaranthus-deflexus/04-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/312584209",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "popular": "Caruru-roxo",
+   "cientifico": "Amaranthus hybridus",
+   "slug": "26-amaranthus-hybridus",
+   "fotos": [
+    {
+     "arquivo": "imagens/26-amaranthus-hybridus/01.jpg",
+     "miniatura": "imagens/26-amaranthus-hybridus/01-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/400620896",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/26-amaranthus-hybridus/02.jpg",
+     "miniatura": "imagens/26-amaranthus-hybridus/02-mini.jpg",
+     "autor": "Neptalí Ramírez Marcial",
+     "licenca": "CC BY",
+     "credito": "Neptalí Ramírez Marcial · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/8756618",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/26-amaranthus-hybridus/03.jpg",
+     "miniatura": "imagens/26-amaranthus-hybridus/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/64396957",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/26-amaranthus-hybridus/04.jpg",
+     "miniatura": "imagens/26-amaranthus-hybridus/04-mini.jpg",
+     "autor": "Ricardo Betancourt Sánchez",
+     "licenca": "CC BY",
+     "credito": "Ricardo Betancourt Sánchez · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/194789213",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "popular": "Caruru-de-espinho",
+   "cientifico": "Amaranthus spinosus",
+   "slug": "27-amaranthus-spinosus",
+   "fotos": [
+    {
+     "arquivo": "imagens/27-amaranthus-spinosus/01.jpg",
+     "miniatura": "imagens/27-amaranthus-spinosus/01-mini.jpg",
+     "autor": "haneesh",
+     "licenca": "CC0",
+     "credito": "haneesh · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/117173331",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 467
+    },
+    {
+     "arquivo": "imagens/27-amaranthus-spinosus/02.jpg",
+     "miniatura": "imagens/27-amaranthus-spinosus/02-mini.jpg",
+     "autor": "Leila Dasher",
+     "licenca": "CC BY",
+     "credito": "Leila Dasher · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/98281234",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/27-amaranthus-spinosus/03.jpg",
+     "miniatura": "imagens/27-amaranthus-spinosus/03-mini.jpg",
+     "autor": "Lsf",
+     "licenca": "CC BY",
+     "credito": "Lsf · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/102227763",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/27-amaranthus-spinosus/04.jpg",
+     "miniatura": "imagens/27-amaranthus-spinosus/04-mini.jpg",
+     "autor": "Bill Keim",
+     "licenca": "CC BY",
+     "credito": "Bill Keim · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/131364221",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "popular": "Carrapicho-rasteiro",
+   "cientifico": "Acanthospermum australe",
+   "slug": "28-acanthospermum-australe",
+   "fotos": [
+    {
+     "arquivo": "imagens/28-acanthospermum-australe/01.jpg",
+     "miniatura": "imagens/28-acanthospermum-australe/01-mini.jpg",
+     "autor": "alandmanson",
+     "licenca": "CC BY",
+     "credito": "alandmanson · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/93063889",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 603
+    },
+    {
+     "arquivo": "imagens/28-acanthospermum-australe/02.jpg",
+     "miniatura": "imagens/28-acanthospermum-australe/02-mini.jpg",
+     "autor": "Stan Shebs",
+     "licenca": "CC BY-SA",
+     "credito": "Stan Shebs · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/101593820",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 694
+    },
+    {
+     "arquivo": "imagens/28-acanthospermum-australe/03.jpg",
+     "miniatura": "imagens/28-acanthospermum-australe/03-mini.jpg",
+     "autor": "Tony Rebelo",
+     "licenca": "CC BY-SA",
+     "credito": "Tony Rebelo · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/108727089",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/28-acanthospermum-australe/04.jpg",
+     "miniatura": "imagens/28-acanthospermum-australe/04-mini.jpg",
+     "autor": "vinicius_s_domingues",
+     "licenca": "CC BY",
+     "credito": "vinicius_s_domingues · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/265650318",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 602
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "popular": "Carrapicho-de-carneiro",
+   "cientifico": "Acanthospermum hispidum",
+   "slug": "29-acanthospermum-hispidum",
+   "fotos": [
+    {
+     "arquivo": "imagens/29-acanthospermum-hispidum/01.jpg",
+     "miniatura": "imagens/29-acanthospermum-hispidum/01-mini.jpg",
+     "autor": "sushantmore",
+     "licenca": "CC0",
+     "credito": "sushantmore · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/36130243",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 545
+    },
+    {
+     "arquivo": "imagens/29-acanthospermum-hispidum/02.jpg",
+     "miniatura": "imagens/29-acanthospermum-hispidum/02-mini.jpg",
+     "autor": "Robert Taylor",
+     "licenca": "CC BY",
+     "credito": "Robert Taylor · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/328935774",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/29-acanthospermum-hispidum/03.jpg",
+     "miniatura": "imagens/29-acanthospermum-hispidum/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/354186166",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/29-acanthospermum-hispidum/04.jpg",
+     "miniatura": "imagens/29-acanthospermum-hispidum/04-mini.jpg",
+     "autor": "Kym Nicolson",
+     "licenca": "CC BY",
+     "credito": "Kym Nicolson · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/130437568",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "popular": "Mentrasto",
+   "cientifico": "Ageratum conyzoides",
+   "slug": "30-ageratum-conyzoides",
+   "fotos": [
+    {
+     "arquivo": "imagens/30-ageratum-conyzoides/01.jpg",
+     "miniatura": "imagens/30-ageratum-conyzoides/01-mini.jpg",
+     "autor": "robert_taylor",
+     "licenca": "CC BY",
+     "credito": "robert_taylor · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/105205140",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/30-ageratum-conyzoides/02.jpg",
+     "miniatura": "imagens/30-ageratum-conyzoides/02-mini.jpg",
+     "autor": "Patrícia Mees",
+     "licenca": "CC BY",
+     "credito": "Patrícia Mees · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/210980231",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/30-ageratum-conyzoides/03.jpg",
+     "miniatura": "imagens/30-ageratum-conyzoides/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/38350223",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 630,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/30-ageratum-conyzoides/04.jpg",
+     "miniatura": "imagens/30-ageratum-conyzoides/04-mini.jpg",
+     "autor": "sdash",
+     "licenca": "CC BY",
+     "credito": "sdash · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/180189076",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "popular": "Picão-preto",
+   "cientifico": "Bidens pilosa",
+   "slug": "31-bidens-pilosa",
+   "fotos": [
+    {
+     "arquivo": "imagens/31-bidens-pilosa/01.jpg",
+     "miniatura": "imagens/31-bidens-pilosa/01-mini.jpg",
+     "autor": "oleksandr_shynder",
+     "licenca": "CC BY",
+     "credito": "oleksandr_shynder · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/101756268",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/31-bidens-pilosa/02.jpg",
+     "miniatura": "imagens/31-bidens-pilosa/02-mini.jpg",
+     "autor": "Elizabete Marchante",
+     "licenca": "CC BY",
+     "credito": "Elizabete Marchante · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/282036727",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 450
+    },
+    {
+     "arquivo": "imagens/31-bidens-pilosa/03.jpg",
+     "miniatura": "imagens/31-bidens-pilosa/03-mini.jpg",
+     "autor": "Takaaki Hattori",
+     "licenca": "CC BY",
+     "credito": "Takaaki Hattori · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/47617341",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/31-bidens-pilosa/04.jpg",
+     "miniatura": "imagens/31-bidens-pilosa/04-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/373289384",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 511
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "popular": "Buva",
+   "cientifico": "Conyza bonariensis",
+   "slug": "32-conyza-bonariensis",
+   "fotos": [
+    {
+     "arquivo": "imagens/32-conyza-bonariensis/01.jpg",
+     "miniatura": "imagens/32-conyza-bonariensis/01-mini.jpg",
+     "autor": "zihaowang",
+     "licenca": "CC BY",
+     "credito": "zihaowang · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/90606153",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 394,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/32-conyza-bonariensis/02.jpg",
+     "miniatura": "imagens/32-conyza-bonariensis/02-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/321333405",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/32-conyza-bonariensis/03.jpg",
+     "miniatura": "imagens/32-conyza-bonariensis/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/127333652",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/32-conyza-bonariensis/04.jpg",
+     "miniatura": "imagens/32-conyza-bonariensis/04-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/409990799",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "popular": "Falsa-serralha",
+   "cientifico": "Emilia sonchifolia",
+   "slug": "33-emilia-sonchifolia",
+   "fotos": [
+    {
+     "arquivo": "imagens/33-emilia-sonchifolia/01.jpg",
+     "miniatura": "imagens/33-emilia-sonchifolia/01-mini.jpg",
+     "autor": "ghulesubhash",
+     "licenca": "CC0",
+     "credito": "ghulesubhash · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/297533460",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 657
+    },
+    {
+     "arquivo": "imagens/33-emilia-sonchifolia/02.jpg",
+     "miniatura": "imagens/33-emilia-sonchifolia/02-mini.jpg",
+     "autor": "Attila Oláh",
+     "licenca": "CC BY",
+     "credito": "Attila Oláh · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/139130003",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/33-emilia-sonchifolia/03.jpg",
+     "miniatura": "imagens/33-emilia-sonchifolia/03-mini.jpg",
+     "autor": "portioid",
+     "licenca": "CC BY",
+     "credito": "portioid · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/6957232",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/33-emilia-sonchifolia/04.jpg",
+     "miniatura": "imagens/33-emilia-sonchifolia/04-mini.jpg",
+     "autor": "Jay Horn",
+     "licenca": "CC BY",
+     "credito": "Jay Horn · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/101728734",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "popular": "Erva-de-touro",
+   "cientifico": "Tridax procumbens",
+   "slug": "34-tridax-procumbens",
+   "fotos": [
+    {
+     "arquivo": "imagens/34-tridax-procumbens/01.jpg",
+     "miniatura": "imagens/34-tridax-procumbens/01-mini.jpg",
+     "autor": "robert_taylor",
+     "licenca": "CC BY",
+     "credito": "robert_taylor · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/113428285",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/34-tridax-procumbens/02.jpg",
+     "miniatura": "imagens/34-tridax-procumbens/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/125174512",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 527
+    },
+    {
+     "arquivo": "imagens/34-tridax-procumbens/03.jpg",
+     "miniatura": "imagens/34-tridax-procumbens/03-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/392528689",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/34-tridax-procumbens/04.jpg",
+     "miniatura": "imagens/34-tridax-procumbens/04-mini.jpg",
+     "autor": "Lsf",
+     "licenca": "CC BY",
+     "credito": "Lsf · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/19816942",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "popular": "Serralha",
+   "cientifico": "Sonchus oleraceus",
+   "slug": "35-sonchus-oleraceus",
+   "fotos": [
+    {
+     "arquivo": "imagens/35-sonchus-oleraceus/01.jpg",
+     "miniatura": "imagens/35-sonchus-oleraceus/01-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/411107557",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/35-sonchus-oleraceus/02.jpg",
+     "miniatura": "imagens/35-sonchus-oleraceus/02-mini.jpg",
+     "autor": "Eleftherios Katsillis",
+     "licenca": "CC BY",
+     "credito": "Eleftherios Katsillis · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/74643482",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/35-sonchus-oleraceus/03.jpg",
+     "miniatura": "imagens/35-sonchus-oleraceus/03-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/413274254",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/35-sonchus-oleraceus/04.jpg",
+     "miniatura": "imagens/35-sonchus-oleraceus/04-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/418346077",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "popular": "Erva-de-botão",
+   "cientifico": "Eclipta alba",
+   "slug": "36-eclipta-alba",
+   "fotos": [
+    {
+     "arquivo": "imagens/36-eclipta-alba/01.jpg",
+     "miniatura": "imagens/36-eclipta-alba/01-mini.jpg",
+     "autor": "lucaschristo",
+     "licenca": "CC BY",
+     "credito": "lucaschristo · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/255167143",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/36-eclipta-alba/02.jpg",
+     "miniatura": "imagens/36-eclipta-alba/02-mini.jpg",
+     "autor": "Matt Berger",
+     "licenca": "CC BY",
+     "credito": "Matt Berger · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/89988286",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/36-eclipta-alba/03.jpg",
+     "miniatura": "imagens/36-eclipta-alba/03-mini.jpg",
+     "autor": "Douglas Goldman",
+     "licenca": "CC BY-SA",
+     "credito": "Douglas Goldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/276987114",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 536
+    },
+    {
+     "arquivo": "imagens/36-eclipta-alba/04.jpg",
+     "miniatura": "imagens/36-eclipta-alba/04-mini.jpg",
+     "autor": "HM Emon",
+     "licenca": "CC BY",
+     "credito": "HM Emon · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/259968252",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "popular": "Melão-de-são-caetano",
+   "cientifico": "Momordica charantia",
+   "slug": "37-momordica-charantia",
+   "fotos": [
+    {
+     "arquivo": "imagens/37-momordica-charantia/01.jpg",
+     "miniatura": "imagens/37-momordica-charantia/01-mini.jpg",
+     "autor": "ian-wolfe",
+     "licenca": "CC0",
+     "credito": "ian-wolfe · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/134236929",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/37-momordica-charantia/02.jpg",
+     "miniatura": "imagens/37-momordica-charantia/02-mini.jpg",
+     "autor": "Douglas Goldman",
+     "licenca": "CC BY-SA",
+     "credito": "Douglas Goldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/155799212",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 536
+    },
+    {
+     "arquivo": "imagens/37-momordica-charantia/03.jpg",
+     "miniatura": "imagens/37-momordica-charantia/03-mini.jpg",
+     "autor": "Helio Lourencini",
+     "licenca": "CC BY",
+     "credito": "Helio Lourencini · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/85852263",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/37-momordica-charantia/04.jpg",
+     "miniatura": "imagens/37-momordica-charantia/04-mini.jpg",
+     "autor": "Helio Lourencini",
+     "licenca": "CC BY",
+     "credito": "Helio Lourencini · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/95762232",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 661
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "popular": "Nabiça",
+   "cientifico": "Raphanus raphanistrum",
+   "slug": "38-raphanus-raphanistrum",
+   "fotos": [
+    {
+     "arquivo": "imagens/38-raphanus-raphanistrum/01.jpg",
+     "miniatura": "imagens/38-raphanus-raphanistrum/01-mini.jpg",
+     "autor": "leaf0605",
+     "licenca": "CC0",
+     "credito": "leaf0605 · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/39240861",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/38-raphanus-raphanistrum/02.jpg",
+     "miniatura": "imagens/38-raphanus-raphanistrum/02-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/367722784",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 449
+    },
+    {
+     "arquivo": "imagens/38-raphanus-raphanistrum/03.jpg",
+     "miniatura": "imagens/38-raphanus-raphanistrum/03-mini.jpg",
+     "autor": "Daniel Cahen",
+     "licenca": "CC BY",
+     "credito": "Daniel Cahen · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/10209388",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/38-raphanus-raphanistrum/04.jpg",
+     "miniatura": "imagens/38-raphanus-raphanistrum/04-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/393751580",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "popular": "Mastruz",
+   "cientifico": "Lepidium virginicum",
+   "slug": "39-lepidium-virginicum",
+   "fotos": [
+    {
+     "arquivo": "imagens/39-lepidium-virginicum/01.jpg",
+     "miniatura": "imagens/39-lepidium-virginicum/01-mini.jpg",
+     "autor": "sdroege",
+     "licenca": "CC0",
+     "credito": "sdroege · CC0 · iNaturalist",
+     "fonte": "http://www.inaturalist.org/observations/330453",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 467
+    },
+    {
+     "arquivo": "imagens/39-lepidium-virginicum/02.jpg",
+     "miniatura": "imagens/39-lepidium-virginicum/02-mini.jpg",
+     "autor": "Douglas Goldman",
+     "licenca": "CC BY-SA",
+     "credito": "Douglas Goldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/145895410",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 536
+    },
+    {
+     "arquivo": "imagens/39-lepidium-virginicum/03.jpg",
+     "miniatura": "imagens/39-lepidium-virginicum/03-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/277062904",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/39-lepidium-virginicum/04.jpg",
+     "miniatura": "imagens/39-lepidium-virginicum/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/166327488",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "popular": "Corda-de-viola",
+   "cientifico": "Ipomoea hederifolia",
+   "slug": "40-ipomoea-hederifolia",
+   "fotos": [
+    {
+     "arquivo": "imagens/40-ipomoea-hederifolia/01.jpg",
+     "miniatura": "imagens/40-ipomoea-hederifolia/01-mini.jpg",
+     "autor": "ajwacaser",
+     "licenca": "CC BY",
+     "credito": "ajwacaser · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/9422120",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 394
+    },
+    {
+     "arquivo": "imagens/40-ipomoea-hederifolia/02.jpg",
+     "miniatura": "imagens/40-ipomoea-hederifolia/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/247339478",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/40-ipomoea-hederifolia/03.jpg",
+     "miniatura": "imagens/40-ipomoea-hederifolia/03-mini.jpg",
+     "autor": "Adriana Nelly Correa Sandoval",
+     "licenca": "CC BY",
+     "credito": "Adriana Nelly Correa Sandoval · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/302873434",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/40-ipomoea-hederifolia/04.jpg",
+     "miniatura": "imagens/40-ipomoea-hederifolia/04-mini.jpg",
+     "autor": "Karla M. Benítez",
+     "licenca": "CC BY",
+     "credito": "Karla M. Benítez · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/245244820",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "popular": "Corda-de-viola",
+   "cientifico": "Ipomoea grandifolia",
+   "slug": "41-ipomoea-grandifolia",
+   "fotos": [
+    {
+     "arquivo": "imagens/41-ipomoea-grandifolia/01.jpg",
+     "miniatura": "imagens/41-ipomoea-grandifolia/01-mini.jpg",
+     "autor": "bahianoayala",
+     "licenca": "CC BY",
+     "credito": "bahianoayala · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/72762110",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 394,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/41-ipomoea-grandifolia/02.jpg",
+     "miniatura": "imagens/41-ipomoea-grandifolia/02-mini.jpg",
+     "autor": "Eduardo Luis Beltrocco",
+     "licenca": "CC BY",
+     "credito": "Eduardo Luis Beltrocco · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/152401096",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/41-ipomoea-grandifolia/03.jpg",
+     "miniatura": "imagens/41-ipomoea-grandifolia/03-mini.jpg",
+     "autor": "Eduardo Luis Beltrocco",
+     "licenca": "CC BY",
+     "credito": "Eduardo Luis Beltrocco · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/108724779",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/41-ipomoea-grandifolia/04.jpg",
+     "miniatura": "imagens/41-ipomoea-grandifolia/04-mini.jpg",
+     "autor": "Eduardo Luis Beltrocco",
+     "licenca": "CC BY",
+     "credito": "Eduardo Luis Beltrocco · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/69720956",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "popular": "Corda-de-viola",
+   "cientifico": "Ipomoea quamoclit",
+   "slug": "42-ipomoea-quamoclit",
+   "fotos": [
+    {
+     "arquivo": "imagens/42-ipomoea-quamoclit/01.jpg",
+     "miniatura": "imagens/42-ipomoea-quamoclit/01-mini.jpg",
+     "autor": "joseantonioap",
+     "licenca": "CC BY",
+     "credito": "joseantonioap · CC BY · iNaturalist",
+     "fonte": "http://conabio.inaturalist.org/observations/2645752",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/42-ipomoea-quamoclit/02.jpg",
+     "miniatura": "imagens/42-ipomoea-quamoclit/02-mini.jpg",
+     "autor": "Sam Kieschnick",
+     "licenca": "CC BY",
+     "credito": "Sam Kieschnick · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/4495617",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/42-ipomoea-quamoclit/03.jpg",
+     "miniatura": "imagens/42-ipomoea-quamoclit/03-mini.jpg",
+     "autor": "Denis Zabin",
+     "licenca": "CC BY",
+     "credito": "Denis Zabin · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/73630120",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 450
+    },
+    {
+     "arquivo": "imagens/42-ipomoea-quamoclit/04.jpg",
+     "miniatura": "imagens/42-ipomoea-quamoclit/04-mini.jpg",
+     "autor": "Bill Levine",
+     "licenca": "CC BY",
+     "credito": "Bill Levine · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/348160276",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "popular": "Merremia",
+   "cientifico": "Merremia cissoides",
+   "slug": "43-merremia-cissoides",
+   "fotos": [
+    {
+     "arquivo": "imagens/43-merremia-cissoides/01.jpg",
+     "miniatura": "imagens/43-merremia-cissoides/01-mini.jpg",
+     "autor": "João Medeiros",
+     "licenca": "CC BY 2.0",
+     "credito": "João Medeiros · CC BY 2.0 · Wikimedia Commons",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Merremia_cissoides.jpg",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/43-merremia-cissoides/02.jpg",
+     "miniatura": "imagens/43-merremia-cissoides/02-mini.jpg",
+     "autor": "Brian Oakes Haiti Hunter",
+     "licenca": "CC BY",
+     "credito": "Brian Oakes Haiti Hunter · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/71421297",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 688
+    },
+    {
+     "arquivo": "imagens/43-merremia-cissoides/03.jpg",
+     "miniatura": "imagens/43-merremia-cissoides/03-mini.jpg",
+     "autor": "João Vitor Oliveira de Souza",
+     "licenca": "CC BY",
+     "credito": "João Vitor Oliveira de Souza · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/113006249",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/43-merremia-cissoides/04.jpg",
+     "miniatura": "imagens/43-merremia-cissoides/04-mini.jpg",
+     "autor": "nasua",
+     "licenca": "CC BY",
+     "credito": "nasua · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/159346262",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "popular": "Merremia",
+   "cientifico": "Merremia aegyptia",
+   "slug": "44-merremia-aegyptia",
+   "fotos": [
+    {
+     "arquivo": "imagens/44-merremia-aegyptia/01.jpg",
+     "miniatura": "imagens/44-merremia-aegyptia/01-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/387201885",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/44-merremia-aegyptia/02.jpg",
+     "miniatura": "imagens/44-merremia-aegyptia/02-mini.jpg",
+     "autor": "Alexis López Hernández",
+     "licenca": "CC BY",
+     "credito": "Alexis López Hernández · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/99771012",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/44-merremia-aegyptia/03.jpg",
+     "miniatura": "imagens/44-merremia-aegyptia/03-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/392514683",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/44-merremia-aegyptia/04.jpg",
+     "miniatura": "imagens/44-merremia-aegyptia/04-mini.jpg",
+     "autor": "Andrew Meeds",
+     "licenca": "CC BY",
+     "credito": "Andrew Meeds · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/133405994",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 516
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "popular": "Erva-de-santa-luzia",
+   "cientifico": "Chamaesyce hirta",
+   "slug": "45-chamaesyce-hirta",
+   "fotos": [
+    {
+     "arquivo": "imagens/45-chamaesyce-hirta/01.jpg",
+     "miniatura": "imagens/45-chamaesyce-hirta/01-mini.jpg",
+     "autor": "Dinesh Valke from Thane, India",
+     "licenca": "CC BY-SA 2.0",
+     "credito": "Dinesh Valke from Thane, India · CC BY-SA 2.0 · Wikimedia Commons",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Chamaesyce_hirta_(1367413654).jpg",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/45-chamaesyce-hirta/02.jpg",
+     "miniatura": "imagens/45-chamaesyce-hirta/02-mini.jpg",
+     "autor": "Ricard Busquets Reverte",
+     "licenca": "CC BY",
+     "credito": "Ricard Busquets Reverte · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/183383178",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/45-chamaesyce-hirta/03.jpg",
+     "miniatura": "imagens/45-chamaesyce-hirta/03-mini.jpg",
+     "autor": "Morten Ross",
+     "licenca": "CC BY",
+     "credito": "Morten Ross · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/1487174",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 532
+    },
+    {
+     "arquivo": "imagens/45-chamaesyce-hirta/04.jpg",
+     "miniatura": "imagens/45-chamaesyce-hirta/04-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/381221494",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "popular": "Erva-andorinha",
+   "cientifico": "Chamaesyce hyssopifolia",
+   "slug": "46-chamaesyce-hyssopifolia",
+   "fotos": [
+    {
+     "arquivo": "imagens/46-chamaesyce-hyssopifolia/01.jpg",
+     "miniatura": "imagens/46-chamaesyce-hyssopifolia/01-mini.jpg",
+     "autor": "Harry Rose from South West Rocks, Australia",
+     "licenca": "CC BY 2.0",
+     "credito": "Harry Rose from South West Rocks, Australia · CC BY 2.0 · Wikimedia Commons",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Chamaesyce_hyssopifolia_flowerhead2_(12112142406).jpg",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 576,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/46-chamaesyce-hyssopifolia/02.jpg",
+     "miniatura": "imagens/46-chamaesyce-hyssopifolia/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/92117993",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 793
+    },
+    {
+     "arquivo": "imagens/46-chamaesyce-hyssopifolia/03.jpg",
+     "miniatura": "imagens/46-chamaesyce-hyssopifolia/03-mini.jpg",
+     "autor": "Ben Machado",
+     "licenca": "CC BY",
+     "credito": "Ben Machado · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/58396536",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/46-chamaesyce-hyssopifolia/04.jpg",
+     "miniatura": "imagens/46-chamaesyce-hyssopifolia/04-mini.jpg",
+     "autor": "Ricus Nel",
+     "licenca": "CC BY",
+     "credito": "Ricus Nel · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/109915779",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "popular": "Gervão-branco",
+   "cientifico": "Croton glandulosus",
+   "slug": "47-croton-glandulosus",
+   "fotos": [
+    {
+     "arquivo": "imagens/47-croton-glandulosus/01.jpg",
+     "miniatura": "imagens/47-croton-glandulosus/01-mini.jpg",
+     "autor": "trfsinani",
+     "licenca": "CC BY",
+     "credito": "trfsinani · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/258191594",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/47-croton-glandulosus/02.jpg",
+     "miniatura": "imagens/47-croton-glandulosus/02-mini.jpg",
+     "autor": "Annika Lindqvist",
+     "licenca": "CC BY",
+     "credito": "Annika Lindqvist · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/56484313",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/47-croton-glandulosus/03.jpg",
+     "miniatura": "imagens/47-croton-glandulosus/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/91072520",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/47-croton-glandulosus/04.jpg",
+     "miniatura": "imagens/47-croton-glandulosus/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/235766668",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "popular": "Leiteiro",
+   "cientifico": "Euphorbia heterophylla",
+   "slug": "48-euphorbia-heterophylla",
+   "fotos": [
+    {
+     "arquivo": "imagens/48-euphorbia-heterophylla/01.jpg",
+     "miniatura": "imagens/48-euphorbia-heterophylla/01-mini.jpg",
+     "autor": "knightericm",
+     "licenca": "CC BY",
+     "credito": "knightericm · CC BY · iNaturalist",
+     "fonte": "http://www.inaturalist.org/observations/3809533",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 466
+    },
+    {
+     "arquivo": "imagens/48-euphorbia-heterophylla/02.jpg",
+     "miniatura": "imagens/48-euphorbia-heterophylla/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/88547916",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 389
+    },
+    {
+     "arquivo": "imagens/48-euphorbia-heterophylla/03.jpg",
+     "miniatura": "imagens/48-euphorbia-heterophylla/03-mini.jpg",
+     "autor": "Eleftherios Katsillis",
+     "licenca": "CC BY",
+     "credito": "Eleftherios Katsillis · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/181876427",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/48-euphorbia-heterophylla/04.jpg",
+     "miniatura": "imagens/48-euphorbia-heterophylla/04-mini.jpg",
+     "autor": "Ricard Busquets Reverte",
+     "licenca": "CC BY",
+     "credito": "Ricard Busquets Reverte · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/199466604",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 563
+    }
+   ]
+  },
+  {
+   "n": 49,
+   "popular": "Quebra-pedra",
+   "cientifico": "Phyllanthus tenellus",
+   "slug": "49-phyllanthus-tenellus",
+   "fotos": [
+    {
+     "arquivo": "imagens/49-phyllanthus-tenellus/01.jpg",
+     "miniatura": "imagens/49-phyllanthus-tenellus/01-mini.jpg",
+     "autor": "edanko",
+     "licenca": "CC BY",
+     "credito": "edanko · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/9683103",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 608,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/49-phyllanthus-tenellus/02.jpg",
+     "miniatura": "imagens/49-phyllanthus-tenellus/02-mini.jpg",
+     "autor": "M. Whitson",
+     "licenca": "CC BY",
+     "credito": "M. Whitson · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/186598685",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/49-phyllanthus-tenellus/03.jpg",
+     "miniatura": "imagens/49-phyllanthus-tenellus/03-mini.jpg",
+     "autor": "Douglas Goldman",
+     "licenca": "CC BY-SA",
+     "credito": "Douglas Goldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/173389060",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 536
+    },
+    {
+     "arquivo": "imagens/49-phyllanthus-tenellus/04.jpg",
+     "miniatura": "imagens/49-phyllanthus-tenellus/04-mini.jpg",
+     "autor": "Celeste Ray",
+     "licenca": "CC BY",
+     "credito": "Celeste Ray · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/69465488",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "popular": "Mamona",
+   "cientifico": "Ricinus communis",
+   "slug": "50-ricinus-communis",
+   "fotos": [
+    {
+     "arquivo": "imagens/50-ricinus-communis/01.jpg",
+     "miniatura": "imagens/50-ricinus-communis/01-mini.jpg",
+     "autor": "zngow",
+     "licenca": "CC0",
+     "credito": "zngow · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/41352779",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 467,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/50-ricinus-communis/02.jpg",
+     "miniatura": "imagens/50-ricinus-communis/02-mini.jpg",
+     "autor": "Meng-Chi Hung",
+     "licenca": "CC BY",
+     "credito": "Meng-Chi Hung · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/108936791",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 360,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/50-ricinus-communis/03.jpg",
+     "miniatura": "imagens/50-ricinus-communis/03-mini.jpg",
+     "autor": "Juanvi",
+     "licenca": "CC BY",
+     "credito": "Juanvi · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/17348064",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/50-ricinus-communis/04.jpg",
+     "miniatura": "imagens/50-ricinus-communis/04-mini.jpg",
+     "autor": "Tony Rebelo",
+     "licenca": "CC BY-SA",
+     "credito": "Tony Rebelo · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/197555072",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "popular": "Carrapicho-beiço-de-boi",
+   "cientifico": "Desmodium incanum",
+   "slug": "51-desmodium-incanum",
+   "fotos": [
+    {
+     "arquivo": "imagens/51-desmodium-incanum/01.jpg",
+     "miniatura": "imagens/51-desmodium-incanum/01-mini.jpg",
+     "autor": "dvollmar",
+     "licenca": "CC BY",
+     "credito": "dvollmar · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/137364496",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 467,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/51-desmodium-incanum/02.jpg",
+     "miniatura": "imagens/51-desmodium-incanum/02-mini.jpg",
+     "autor": "Tony Rebelo",
+     "licenca": "CC BY-SA",
+     "credito": "Tony Rebelo · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/361269589",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 479
+    },
+    {
+     "arquivo": "imagens/51-desmodium-incanum/03.jpg",
+     "miniatura": "imagens/51-desmodium-incanum/03-mini.jpg",
+     "autor": "Wes Gapp",
+     "licenca": "CC BY",
+     "credito": "Wes Gapp · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/129976954",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 694,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/51-desmodium-incanum/04.jpg",
+     "miniatura": "imagens/51-desmodium-incanum/04-mini.jpg",
+     "autor": "Alex Popovkin",
+     "licenca": "CC BY",
+     "credito": "Alex Popovkin · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/27170",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 451
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "popular": "Fedegoso",
+   "cientifico": "Senna obtusifolia",
+   "slug": "52-senna-obtusifolia",
+   "fotos": [
+    {
+     "arquivo": "imagens/52-senna-obtusifolia/01.jpg",
+     "miniatura": "imagens/52-senna-obtusifolia/01-mini.jpg",
+     "autor": "benmo",
+     "licenca": "CC BY",
+     "credito": "benmo · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/31930089",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/52-senna-obtusifolia/02.jpg",
+     "miniatura": "imagens/52-senna-obtusifolia/02-mini.jpg",
+     "autor": "Ong Jyh Seng",
+     "licenca": "CC BY-SA",
+     "credito": "Ong Jyh Seng · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/20551414",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 450
+    },
+    {
+     "arquivo": "imagens/52-senna-obtusifolia/03.jpg",
+     "miniatura": "imagens/52-senna-obtusifolia/03-mini.jpg",
+     "autor": "Karim Haddad",
+     "licenca": "CC BY",
+     "credito": "Karim Haddad · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/141526126",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/52-senna-obtusifolia/04.jpg",
+     "miniatura": "imagens/52-senna-obtusifolia/04-mini.jpg",
+     "autor": "lejones417",
+     "licenca": "CC BY-SA",
+     "credito": "lejones417 · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/125604931",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 53,
+   "popular": "Mata-pasto",
+   "cientifico": "Senna occidentalis",
+   "slug": "53-senna-occidentalis",
+   "fotos": [
+    {
+     "arquivo": "imagens/53-senna-occidentalis/01.jpg",
+     "miniatura": "imagens/53-senna-occidentalis/01-mini.jpg",
+     "autor": "juancruzado",
+     "licenca": "CC BY-SA",
+     "credito": "juancruzado · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/37175462",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/53-senna-occidentalis/02.jpg",
+     "miniatura": "imagens/53-senna-occidentalis/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/251544135",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/53-senna-occidentalis/03.jpg",
+     "miniatura": "imagens/53-senna-occidentalis/03-mini.jpg",
+     "autor": "Pablo H Capovilla",
+     "licenca": "CC BY",
+     "credito": "Pablo H Capovilla · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/283639035",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/53-senna-occidentalis/04.jpg",
+     "miniatura": "imagens/53-senna-occidentalis/04-mini.jpg",
+     "autor": "Thomaz Ricardo Favreto Sinani",
+     "licenca": "CC BY",
+     "credito": "Thomaz Ricardo Favreto Sinani · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/260247656",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 451
+    }
+   ]
+  },
+  {
+   "n": 54,
+   "popular": "Mucuna-preta",
+   "cientifico": "Mucuna aterrima",
+   "slug": "54-mucuna-aterrima",
+   "fotos": [
+    {
+     "arquivo": "imagens/54-mucuna-aterrima/01.jpg",
+     "miniatura": "imagens/54-mucuna-aterrima/01-mini.jpg",
+     "autor": "leaf0605",
+     "licenca": "CC0",
+     "credito": "leaf0605 · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/40639999",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/54-mucuna-aterrima/02.jpg",
+     "miniatura": "imagens/54-mucuna-aterrima/02-mini.jpg",
+     "autor": "Alexis López Hernández",
+     "licenca": "CC BY",
+     "credito": "Alexis López Hernández · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/6479284013",
+     "origem": "GBIF",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/54-mucuna-aterrima/03.jpg",
+     "miniatura": "imagens/54-mucuna-aterrima/03-mini.jpg",
+     "autor": "Alexis López Hernández",
+     "licenca": "CC BY",
+     "credito": "Alexis López Hernández · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/6479284013",
+     "origem": "GBIF",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/54-mucuna-aterrima/04.jpg",
+     "miniatura": "imagens/54-mucuna-aterrima/04-mini.jpg",
+     "autor": "Alexis López Hernández",
+     "licenca": "CC BY",
+     "credito": "Alexis López Hernández · CC BY · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/6479284013",
+     "origem": "GBIF",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 55,
+   "popular": "Rubim",
+   "cientifico": "Leonurus sibiricus",
+   "slug": "55-leonurus-sibiricus",
+   "fotos": [
+    {
+     "arquivo": "imagens/55-leonurus-sibiricus/01.jpg",
+     "miniatura": "imagens/55-leonurus-sibiricus/01-mini.jpg",
+     "autor": "naturalist4631",
+     "licenca": "CC BY",
+     "credito": "naturalist4631 · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/231979561",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/55-leonurus-sibiricus/02.jpg",
+     "miniatura": "imagens/55-leonurus-sibiricus/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/72015499",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/55-leonurus-sibiricus/03.jpg",
+     "miniatura": "imagens/55-leonurus-sibiricus/03-mini.jpg",
+     "autor": "Nina Filippova",
+     "licenca": "CC BY",
+     "credito": "Nina Filippova · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/92353711",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 534,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/55-leonurus-sibiricus/04.jpg",
+     "miniatura": "imagens/55-leonurus-sibiricus/04-mini.jpg",
+     "autor": "Urgamal Magsar",
+     "licenca": "CC BY",
+     "credito": "Urgamal Magsar · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/186520480",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 389
+    }
+   ]
+  },
+  {
+   "n": 56,
+   "popular": "Guanxuma",
+   "cientifico": "Sida rhombifolia",
+   "slug": "56-sida-rhombifolia",
+   "fotos": [
+    {
+     "arquivo": "imagens/56-sida-rhombifolia/01.jpg",
+     "miniatura": "imagens/56-sida-rhombifolia/01-mini.jpg",
+     "autor": "douggoldman",
+     "licenca": "CC BY-SA",
+     "credito": "douggoldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/152741168",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 469
+    },
+    {
+     "arquivo": "imagens/56-sida-rhombifolia/02.jpg",
+     "miniatura": "imagens/56-sida-rhombifolia/02-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/401734508",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 449
+    },
+    {
+     "arquivo": "imagens/56-sida-rhombifolia/03.jpg",
+     "miniatura": "imagens/56-sida-rhombifolia/03-mini.jpg",
+     "autor": "Ricard Busquets Reverte",
+     "licenca": "CC BY",
+     "credito": "Ricard Busquets Reverte · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/131348211",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/56-sida-rhombifolia/04.jpg",
+     "miniatura": "imagens/56-sida-rhombifolia/04-mini.jpg",
+     "autor": "Rebecca Gimenez Husted",
+     "licenca": "CC BY",
+     "credito": "Rebecca Gimenez Husted · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/123389406",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 57,
+   "popular": "Malvastro",
+   "cientifico": "Sida cordifolia",
+   "slug": "57-sida-cordifolia",
+   "fotos": [
+    {
+     "arquivo": "imagens/57-sida-cordifolia/01.jpg",
+     "miniatura": "imagens/57-sida-cordifolia/01-mini.jpg",
+     "autor": "buggybuddy",
+     "licenca": "CC0",
+     "credito": "buggybuddy · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/60479652",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/57-sida-cordifolia/02.jpg",
+     "miniatura": "imagens/57-sida-cordifolia/02-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/142298387",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 450,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/57-sida-cordifolia/03.jpg",
+     "miniatura": "imagens/57-sida-cordifolia/03-mini.jpg",
+     "autor": "Greg Tasney",
+     "licenca": "CC BY-SA",
+     "credito": "Greg Tasney · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/146031237",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/57-sida-cordifolia/04.jpg",
+     "miniatura": "imagens/57-sida-cordifolia/04-mini.jpg",
+     "autor": "Greg Tasney",
+     "licenca": "CC BY-SA",
+     "credito": "Greg Tasney · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/148408546",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "popular": "Beldroega",
+   "cientifico": "Portulaca oleracea",
+   "slug": "58-portulaca-oleracea",
+   "fotos": [
+    {
+     "arquivo": "imagens/58-portulaca-oleracea/01.jpg",
+     "miniatura": "imagens/58-portulaca-oleracea/01-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/401402548",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/58-portulaca-oleracea/02.jpg",
+     "miniatura": "imagens/58-portulaca-oleracea/02-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/381837306",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/58-portulaca-oleracea/03.jpg",
+     "miniatura": "imagens/58-portulaca-oleracea/03-mini.jpg",
+     "autor": "Георгий Виноградов (Georgy Vinogradov)",
+     "licenca": "CC BY",
+     "credito": "Георгий Виноградов (Georgy Vinogradov) · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/33545414",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 450
+    },
+    {
+     "arquivo": "imagens/58-portulaca-oleracea/04.jpg",
+     "miniatura": "imagens/58-portulaca-oleracea/04-mini.jpg",
+     "autor": "Michele Jones",
+     "licenca": "CC BY",
+     "credito": "Michele Jones · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/32352393",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 59,
+   "popular": "Poaia-branca",
+   "cientifico": "Richardia brasiliensis",
+   "slug": "59-richardia-brasiliensis",
+   "fotos": [
+    {
+     "arquivo": "imagens/59-richardia-brasiliensis/01.jpg",
+     "miniatura": "imagens/59-richardia-brasiliensis/01-mini.jpg",
+     "autor": "douggoldman",
+     "licenca": "CC BY-SA",
+     "credito": "douggoldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/193234492",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 469
+    },
+    {
+     "arquivo": "imagens/59-richardia-brasiliensis/02.jpg",
+     "miniatura": "imagens/59-richardia-brasiliensis/02-mini.jpg",
+     "autor": "Alison Northup",
+     "licenca": "CC BY",
+     "credito": "Alison Northup · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/18891992",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/59-richardia-brasiliensis/03.jpg",
+     "miniatura": "imagens/59-richardia-brasiliensis/03-mini.jpg",
+     "autor": "Alison Northup",
+     "licenca": "CC BY",
+     "credito": "Alison Northup · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/48245798",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/59-richardia-brasiliensis/04.jpg",
+     "miniatura": "imagens/59-richardia-brasiliensis/04-mini.jpg",
+     "autor": "Sam Kieschnick",
+     "licenca": "CC BY",
+     "credito": "Sam Kieschnick · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/123100774",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 60,
+   "popular": "Erva-quente",
+   "cientifico": "Spermacoce latifolia",
+   "slug": "60-spermacoce-latifolia",
+   "fotos": [
+    {
+     "arquivo": "imagens/60-spermacoce-latifolia/01.jpg",
+     "miniatura": "imagens/60-spermacoce-latifolia/01-mini.jpg",
+     "autor": "fmunoz",
+     "licenca": "CC BY",
+     "credito": "fmunoz · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/333132171",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 315,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/60-spermacoce-latifolia/02.jpg",
+     "miniatura": "imagens/60-spermacoce-latifolia/02-mini.jpg",
+     "autor": "Paulmathi Vinod",
+     "licenca": "CC BY",
+     "credito": "Paulmathi Vinod · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/249019415",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/60-spermacoce-latifolia/03.jpg",
+     "miniatura": "imagens/60-spermacoce-latifolia/03-mini.jpg",
+     "autor": "Ong Jyh Seng",
+     "licenca": "CC BY-SA",
+     "credito": "Ong Jyh Seng · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/209403583",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/60-spermacoce-latifolia/04.jpg",
+     "miniatura": "imagens/60-spermacoce-latifolia/04-mini.jpg",
+     "autor": "Jacy Chen",
+     "licenca": "CC BY",
+     "credito": "Jacy Chen · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/91817970",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 601
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "popular": "Vassourinha-de-botão",
+   "cientifico": "Spermacoce verticillata",
+   "slug": "61-spermacoce-verticillata",
+   "fotos": [
+    {
+     "arquivo": "imagens/61-spermacoce-verticillata/01.jpg",
+     "miniatura": "imagens/61-spermacoce-verticillata/01-mini.jpg",
+     "autor": "douggoldman",
+     "licenca": "CC BY-SA",
+     "credito": "douggoldman · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/241084221",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 469
+    },
+    {
+     "arquivo": "imagens/61-spermacoce-verticillata/02.jpg",
+     "miniatura": "imagens/61-spermacoce-verticillata/02-mini.jpg",
+     "autor": "Brian Finzel",
+     "licenca": "CC BY-SA",
+     "credito": "Brian Finzel · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/327046328",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/61-spermacoce-verticillata/03.jpg",
+     "miniatura": "imagens/61-spermacoce-verticillata/03-mini.jpg",
+     "autor": "ritirene",
+     "licenca": "CC BY",
+     "credito": "ritirene · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/246054803",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/61-spermacoce-verticillata/04.jpg",
+     "miniatura": "imagens/61-spermacoce-verticillata/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/37598427",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "popular": "Balãozinho",
+   "cientifico": "Cardiospermum halicacabum",
+   "slug": "62-cardiospermum-halicacabum",
+   "fotos": [
+    {
+     "arquivo": "imagens/62-cardiospermum-halicacabum/01.jpg",
+     "miniatura": "imagens/62-cardiospermum-halicacabum/01-mini.jpg",
+     "autor": "codystricker",
+     "licenca": "CC BY",
+     "credito": "codystricker · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/57997238",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/62-cardiospermum-halicacabum/02.jpg",
+     "miniatura": "imagens/62-cardiospermum-halicacabum/02-mini.jpg",
+     "autor": "Ong Jyh Seng",
+     "licenca": "CC BY-SA",
+     "credito": "Ong Jyh Seng · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/103867258",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/62-cardiospermum-halicacabum/03.jpg",
+     "miniatura": "imagens/62-cardiospermum-halicacabum/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/329263755",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/62-cardiospermum-halicacabum/04.jpg",
+     "miniatura": "imagens/62-cardiospermum-halicacabum/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/324244978",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 63,
+   "popular": "Joá-de-capote",
+   "cientifico": "Nicandra physalodes",
+   "slug": "63-nicandra-physalodes",
+   "fotos": [
+    {
+     "arquivo": "imagens/63-nicandra-physalodes/01.jpg",
+     "miniatura": "imagens/63-nicandra-physalodes/01-mini.jpg",
+     "autor": "tomasp",
+     "licenca": "CC0",
+     "credito": "tomasp · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/348517718",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/63-nicandra-physalodes/02.jpg",
+     "miniatura": "imagens/63-nicandra-physalodes/02-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/265312189",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/63-nicandra-physalodes/03.jpg",
+     "miniatura": "imagens/63-nicandra-physalodes/03-mini.jpg",
+     "autor": "Shaun Swanepoel",
+     "licenca": "CC BY",
+     "credito": "Shaun Swanepoel · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/55800852",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/63-nicandra-physalodes/04.jpg",
+     "miniatura": "imagens/63-nicandra-physalodes/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/18235663",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 64,
+   "popular": "Maria-pretinha",
+   "cientifico": "Solanum americanum",
+   "slug": "64-solanum-americanum",
+   "fotos": [
+    {
+     "arquivo": "imagens/64-solanum-americanum/01.jpg",
+     "miniatura": "imagens/64-solanum-americanum/01-mini.jpg",
+     "autor": "woodcut55",
+     "licenca": "CC BY",
+     "credito": "woodcut55 · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/59994619",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 525,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/64-solanum-americanum/02.jpg",
+     "miniatura": "imagens/64-solanum-americanum/02-mini.jpg",
+     "autor": "Takaaki Hattori",
+     "licenca": "CC BY",
+     "credito": "Takaaki Hattori · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/39744944",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 532
+    },
+    {
+     "arquivo": "imagens/64-solanum-americanum/03.jpg",
+     "miniatura": "imagens/64-solanum-americanum/03-mini.jpg",
+     "autor": "Carl Ramirez",
+     "licenca": "CC BY",
+     "credito": "Carl Ramirez · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/324411719",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/64-solanum-americanum/04.jpg",
+     "miniatura": "imagens/64-solanum-americanum/04-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/12427996",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 700
+    }
+   ]
+  },
+  {
+   "n": 65,
+   "popular": "Tiririca",
+   "cientifico": "Cyperus rotundus",
+   "slug": "65-cyperus-rotundus",
+   "fotos": [
+    {
+     "arquivo": "imagens/65-cyperus-rotundus/01.jpg",
+     "miniatura": "imagens/65-cyperus-rotundus/01-mini.jpg",
+     "autor": "zngow",
+     "licenca": "CC0",
+     "credito": "zngow · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/70847635",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/65-cyperus-rotundus/02.jpg",
+     "miniatura": "imagens/65-cyperus-rotundus/02-mini.jpg",
+     "autor": "chiuluan",
+     "licenca": "CC BY",
+     "credito": "chiuluan · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/90859232",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/65-cyperus-rotundus/03.jpg",
+     "miniatura": "imagens/65-cyperus-rotundus/03-mini.jpg",
+     "autor": "no rights reserved",
+     "licenca": "CC0",
+     "credito": "no rights reserved · CC0 · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/59124812",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/65-cyperus-rotundus/04.jpg",
+     "miniatura": "imagens/65-cyperus-rotundus/04-mini.jpg",
+     "autor": "Martin Purdy",
+     "licenca": "CC BY",
+     "credito": "Martin Purdy · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/15958117",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    }
+   ]
+  },
+  {
+   "n": 66,
+   "popular": "Tiririca-amarela",
+   "cientifico": "Cyperus esculentus",
+   "slug": "66-cyperus-esculentus",
+   "fotos": [
+    {
+     "arquivo": "imagens/66-cyperus-esculentus/01.jpg",
+     "miniatura": "imagens/66-cyperus-esculentus/01-mini.jpg",
+     "autor": "milan_chytry",
+     "licenca": "CC BY",
+     "credito": "milan_chytry · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/238075892",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/66-cyperus-esculentus/02.jpg",
+     "miniatura": "imagens/66-cyperus-esculentus/02-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/292157089",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/66-cyperus-esculentus/03.jpg",
+     "miniatura": "imagens/66-cyperus-esculentus/03-mini.jpg",
+     "autor": "Stephen Thorpe",
+     "licenca": "CC BY",
+     "credito": "Stephen Thorpe · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/196183495",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/66-cyperus-esculentus/04.jpg",
+     "miniatura": "imagens/66-cyperus-esculentus/04-mini.jpg",
+     "autor": "Stephen Thorpe",
+     "licenca": "CC BY",
+     "credito": "Stephen Thorpe · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/73343857",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 67,
+   "popular": "Junquinho",
+   "cientifico": "Cyperus flavus",
+   "slug": "67-cyperus-flavus",
+   "fotos": [
+    {
+     "arquivo": "imagens/67-cyperus-flavus/01.jpg",
+     "miniatura": "imagens/67-cyperus-flavus/01-mini.jpg",
+     "autor": "Wright, C. (no. 730)",
+     "licenca": "CC BY-SA",
+     "credito": "Wright, C. (no. 730) · CC BY-SA · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/1638364507",
+     "origem": "GBIF",
+     "parte": "exsicata (herbário)",
+     "largura": 532,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/67-cyperus-flavus/02.jpg",
+     "miniatura": "imagens/67-cyperus-flavus/02-mini.jpg",
+     "autor": "Naturalis Biodiversity Center",
+     "licenca": "CC0",
+     "credito": "Naturalis Biodiversity Center · CC0 · GBIF",
+     "fonte": "https://www.gbif.org/occurrence/2513034992",
+     "origem": "GBIF",
+     "parte": "exsicata (herbário)",
+     "largura": 498,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 68,
+   "popular": "Junquinho",
+   "cientifico": "Cyperus ferax",
+   "slug": "68-cyperus-ferax",
+   "fotos": [
+    {
+     "arquivo": "imagens/68-cyperus-ferax/01.jpg",
+     "miniatura": "imagens/68-cyperus-ferax/01-mini.jpg",
+     "autor": "Ricard Busquets Reverte",
+     "licenca": "CC BY",
+     "credito": "Ricard Busquets Reverte · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/121737490",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    },
+    {
+     "arquivo": "imagens/68-cyperus-ferax/02.jpg",
+     "miniatura": "imagens/68-cyperus-ferax/02-mini.jpg",
+     "autor": "Kylie Etter",
+     "licenca": "CC BY",
+     "credito": "Kylie Etter · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/33063298",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/68-cyperus-ferax/03.jpg",
+     "miniatura": "imagens/68-cyperus-ferax/03-mini.jpg",
+     "autor": "chiuluan",
+     "licenca": "CC BY",
+     "credito": "chiuluan · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/61540168",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/68-cyperus-ferax/04.jpg",
+     "miniatura": "imagens/68-cyperus-ferax/04-mini.jpg",
+     "autor": "Tom Scavo",
+     "licenca": "CC BY",
+     "credito": "Tom Scavo · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/324301076",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    }
+   ]
+  },
+  {
+   "n": 69,
+   "popular": "Tiririca-do-brejo",
+   "cientifico": "Cyperus difformis",
+   "slug": "69-cyperus-difformis",
+   "fotos": [
+    {
+     "arquivo": "imagens/69-cyperus-difformis/01.jpg",
+     "miniatura": "imagens/69-cyperus-difformis/01-mini.jpg",
+     "autor": "zebedeugalinha",
+     "licenca": "CC BY",
+     "credito": "zebedeugalinha · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/292159882",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 700,
+     "altura": 525
+    },
+    {
+     "arquivo": "imagens/69-cyperus-difformis/02.jpg",
+     "miniatura": "imagens/69-cyperus-difformis/02-mini.jpg",
+     "autor": "Lucas Christofides",
+     "licenca": "CC BY",
+     "credito": "Lucas Christofides · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/276381707",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 600,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/69-cyperus-difformis/03.jpg",
+     "miniatura": "imagens/69-cyperus-difformis/03-mini.jpg",
+     "autor": "Lucas Christofides",
+     "licenca": "CC BY",
+     "credito": "Lucas Christofides · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/258898854",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/69-cyperus-difformis/04.jpg",
+     "miniatura": "imagens/69-cyperus-difformis/04-mini.jpg",
+     "autor": "Greg Tasney",
+     "licenca": "CC BY-SA",
+     "credito": "Greg Tasney · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/260592707",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 534
+    }
+   ]
+  },
+  {
+   "n": 70,
+   "popular": "Trapoeraba",
+   "cientifico": "Commelina benghalensis",
+   "slug": "70-commelina-benghalensis",
+   "fotos": [
+    {
+     "arquivo": "imagens/70-commelina-benghalensis/01.jpg",
+     "miniatura": "imagens/70-commelina-benghalensis/01-mini.jpg",
+     "autor": "wynand_uys",
+     "licenca": "CC BY",
+     "credito": "wynand_uys · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/149822977",
+     "origem": "banco anterior",
+     "parte": null,
+     "largura": 537,
+     "altura": 700
+    },
+    {
+     "arquivo": "imagens/70-commelina-benghalensis/02.jpg",
+     "miniatura": "imagens/70-commelina-benghalensis/02-mini.jpg",
+     "autor": "Raja Sekhar Chimirala",
+     "licenca": "CC BY",
+     "credito": "Raja Sekhar Chimirala · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/400637487",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 800
+    },
+    {
+     "arquivo": "imagens/70-commelina-benghalensis/03.jpg",
+     "miniatura": "imagens/70-commelina-benghalensis/03-mini.jpg",
+     "autor": "Dinesh Valke",
+     "licenca": "CC BY-SA",
+     "credito": "Dinesh Valke · CC BY-SA · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/78351415",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 600
+    },
+    {
+     "arquivo": "imagens/70-commelina-benghalensis/04.jpg",
+     "miniatura": "imagens/70-commelina-benghalensis/04-mini.jpg",
+     "autor": "Thomaz Ricardo Favreto Sinani",
+     "licenca": "CC BY",
+     "credito": "Thomaz Ricardo Favreto Sinani · CC BY · iNaturalist",
+     "fonte": "https://www.inaturalist.org/observations/207071757",
+     "origem": "iNaturalist",
+     "parte": null,
+     "largura": 800,
+     "altura": 450
+    }
+   ]
+  }
+ ],
+ "total_fotos": 278
+}
