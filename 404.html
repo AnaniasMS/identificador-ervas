@@ -51,12 +51,32 @@ dialog::backdrop{background:#0009}
 #instalar{display:none;position:fixed;right:16px;bottom:16px;z-index:50;background:#16a34a;color:#fff;border:0;border-radius:999px;padding:14px 20px;font-weight:800;font-size:16px;box-shadow:0 4px 16px #0005;cursor:pointer}
 .oculto{display:none}.contagem{font-size:13px;color:#4b6350;margin:0 0 10px}
 footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
+
+#scanner-btn{width:100%;padding:18px;border:0;border-radius:14px;background:#16a34a;color:#fff;font-weight:800;font-size:18px;cursor:pointer;margin-bottom:12px;box-shadow:0 4px 14px #16a34a55}
+#scanner{position:fixed;inset:0;background:#000;z-index:100;display:none;flex-direction:column}
+#scanner.aberto{display:flex}
+#scanner-video-wrap{position:relative;flex:1;overflow:hidden;background:#000}
+#scanner-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#scanner-moldura{position:absolute;left:50%;top:46%;width:min(78vw,340px);aspect-ratio:1;transform:translate(-50%,-50%);border:3px solid #4ade80;border-radius:18px;box-shadow:0 0 0 9999px #0007;pointer-events:none}
+#scanner-instrucao{position:absolute;left:0;right:0;top:14px;text-align:center;color:#fff;font-weight:700;font-size:16px;text-shadow:0 1px 6px #000;padding:0 16px}
+#scanner-status{position:absolute;left:12px;right:12px;bottom:12px;background:#000c;color:#fff;border-radius:12px;padding:10px 12px;font-size:14px;text-align:center}
+#scanner-resultados{background:#0b1f10;color:#fff;padding:12px}
+#scanner-resultados h3{margin:0 0 8px;font-size:15px}
+.scan-item{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#ffffff14;border:1px solid #ffffff33;color:#fff;border-radius:12px;padding:10px;margin-bottom:8px;cursor:pointer}
+.scan-item img{width:52px;height:52px;object-fit:cover;border-radius:9px;background:#dbe8d4}
+.scan-item .nome{flex:1}.scan-item .nome b{display:block;font-size:16px}.scan-item .nome i{color:#bbf7d0;font-size:13px}
+.scan-item .pct{font-weight:800;font-size:18px;color:#4ade80}
+.scan-barra{height:6px;background:#ffffff2b;border-radius:99px;overflow:hidden;margin-top:5px}.scan-barra div{height:100%;background:#4ade80}
+#scanner-botoes{display:flex;gap:10px;background:#0b1f10;padding:0 12px 16px}
+#scanner-botoes button{flex:1;padding:14px;border:0;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer;background:#fff;color:#14532d}
+#scanner-botoes button.secundario{background:#ffffff26;color:#fff}
+#scanner-aviso{font-size:12px;color:#d1fae5;margin:2px 0 0}
 </style>
 </head>
 <body>
 <header>
 <h1>🌿 Ervas Daninhas do Canavial</h1>
-<p>70 espécies · 278 fotos de referência para comparar e identificar</p>
+<p>70 espécies · 278 fotos de referência · scanner em tempo real no aparelho</p>
 <nav>
 <button id="tab-identificar" class="ativo">📷 Identificar</button>
 <button id="tab-catalogo">📖 Catálogo</button>
@@ -64,7 +84,8 @@ footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
 </header>
 <main>
 <section id="tela-identificar">
-<div class="aviso"><strong>Como funciona:</strong> tire ou escolha uma foto da planta e compare com as fotos do catálogo abaixo (use ‹ › em cada espécie para trocar a foto de referência), filtrando pelo tipo de folha. Aqui a identificação é por <strong>comparação visual</strong> — o reconhecimento automático por foto fica no app do Muse. Este guia é só de identificação: não recomenda herbicida nem dose.</div>
+<div class="aviso"><strong>Como funciona:</strong> tire ou escolha uma foto da planta e compare com as fotos do catálogo abaixo (use ‹ › em cada espécie para trocar a foto de referência), filtrando pelo tipo de folha. Use o <strong>scanner em tempo real</strong> para sugestões automáticas ou compare visualmente com o catálogo. Este guia é só de identificação: não recomenda herbicida nem dose.</div>
+<button id="scanner-btn">📷 Scanner em tempo real — apontar para a erva</button>
 <div class="foto-botoes">
 <div class="foto-btn">📷 Tirar foto<input type="file" accept="image/*" capture="environment" id="input-camera" aria-label="Tirar foto"></div>
 <div class="foto-btn">🖼️ Escolher da galeria<input type="file" accept="image/*" id="input-galeria" aria-label="Escolher da galeria"></div>
@@ -81,6 +102,25 @@ footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
 <div class="grade" id="grade"></div>
 <footer>Banco com 278 fotos de licença livre (CC0 / CC BY / CC BY-SA) — autor, licença e fonte de cada foto na ficha. As fotos carregam conforme você abre e ficam guardadas no aparelho para uso offline.</footer>
 </main>
+
+<div id="scanner" role="dialog" aria-label="Scanner de ervas em tempo real">
+  <div id="scanner-video-wrap">
+    <video id="scanner-video" autoplay playsinline muted></video>
+    <div id="scanner-moldura"></div>
+    <div id="scanner-instrucao">Aponte para a erva e chegue perto da folha ou da flor</div>
+    <div id="scanner-status">Preparando…</div>
+  </div>
+  <div id="scanner-resultados">
+    <h3>Espécies mais parecidas <span style="font-weight:400;color:#bbf7d0">(toque para ver a ficha)</span></h3>
+    <div id="scanner-lista"><p style="margin:4px 0;color:#d1fae5">Aguardando a primeira leitura…</p></div>
+    <p id="scanner-aviso">Sugestão por semelhança com as fotos do catálogo — confirme na ficha antes de decidir. Sem recomendação de herbicida ou dose.</p>
+  </div>
+  <div id="scanner-botoes">
+    <button id="scanner-pausar" class="secundario">⏸️ Pausar</button>
+    <button id="scanner-lanterna" class="secundario" style="display:none">🔦 Lanterna</button>
+    <button id="scanner-fechar">✖ Fechar</button>
+  </div>
+</div>
 <dialog id="ficha-dialog"><div class="ficha" id="ficha"></div></dialog>
 <button id="instalar">📲 Instalar o aplicativo</button>
 <script>
@@ -142,6 +182,161 @@ window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();promptInsta
 $("instalar").onclick=()=>{if(!promptInstalar)return;promptInstalar.prompt();promptInstalar.userChoice.then(()=>{promptInstalar=null;$("instalar").style.display="none";});};
 window.addEventListener("appinstalled",()=>{$("instalar").style.display="none";});
 if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{});}
+</script>
+
+<script type="module">
+// ===== Scanner em tempo real (DINOv2-small quantizado, roda no aparelho) =====
+const SC={modelo:null,refs:null,protos:null,stream:null,rodando:false,pausado:false,ema:null,lanterna:false,carregando:false};
+const scStatus=t=>{document.getElementById("scanner-status").textContent=t;};
+async function scCarregarRefs(){
+  if(SC.refs)return;
+  const d=await (await fetch("embeddings.json")).json();
+  const bin=atob(d.vetores); const q=new Int8Array(bin.length);
+  for(let i=0;i<bin.length;i++)q[i]=bin.charCodeAt(i)<<24>>24;
+  const dim=d.dim, refs=[];
+  for(let r=0;r<d.refs;r++){
+    const v=new Float32Array(dim); let norm=0;
+    for(let j=0;j<dim;j++){v[j]=q[r*dim+j]*d.escalas[r]; norm+=v[j]*v[j];}
+    norm=Math.sqrt(norm)||1; for(let j=0;j<dim;j++)v[j]/=norm;
+    refs.push({n:d.especies[r],v});
+  }
+  SC.refs=refs;
+  // protótipo (média) por espécie, só com os recortes centrais (1ª metade)
+  SC.protos={};
+  const metade=d.refs/2;
+  for(let r=0;r<metade;r++){
+    const n=refs[r].n;
+    if(!SC.protos[n])SC.protos[n]={soma:new Float32Array(dim),qtd:0};
+    const p=SC.protos[n]; p.qtd++;
+    for(let j=0;j<dim;j++)p.soma[j]+=refs[r].v[j];
+  }
+  for(const n in SC.protos){
+    const p=SC.protos[n]; let norm=0;
+    for(let j=0;j<dim;j++){p.soma[j]/=p.qtd; norm+=p.soma[j]*p.soma[j];}
+    norm=Math.sqrt(norm)||1; for(let j=0;j<dim;j++)p.soma[j]/=norm;
+    SC.protos[n]=p.soma;
+  }
+}
+async function scCarregarModelo(){
+  if(SC.modelo||SC.carregando)return;
+  SC.carregando=true;
+  try{
+    scStatus("Baixando o reconhecedor (cerca de 25 MB, só na primeira vez — precisa de internet)…");
+    const T=await import("https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.2");
+    T.env.allowLocalModels=false;
+    SC.Tensor=T.Tensor;
+    SC.modelo=await T.AutoModel.from_pretrained("Xenova/dinov2-small",{
+      dtype:"q8",
+      progress_callback:p=>{
+        if(p&&p.status==="progress"&&p.total)scStatus("Baixando o reconhecedor… "+Math.round(p.loaded/p.total*100)+"% (só na primeira vez)");
+      }
+    });
+    scStatus("Reconhecedor pronto. Aponte para a erva…");
+  }finally{SC.carregando=false;}
+}
+const scCanvas=document.createElement("canvas"); scCanvas.width=scCanvas.height=224;
+async function scEmbedding(){
+  const video=document.getElementById("scanner-video");
+  const vw=video.videoWidth, vh=video.videoHeight;
+  if(!vw||!vh)return null;
+  const s=Math.min(vw,vh);
+  const ctx=scCanvas.getContext("2d",{willReadFrequently:true});
+  ctx.drawImage(video,(vw-s)/2,(vh-s)/2,s,s,0,0,224,224);
+  const img=ctx.getImageData(0,0,224,224).data;
+  const mean=[0.485,0.456,0.406], std=[0.229,0.224,0.225];
+  const px=new Float32Array(3*224*224);
+  for(let i=0;i<224*224;i++)for(let c=0;c<3;c++)px[c*224*224+i]=(img[i*4+c]/255-mean[c])/std[c];
+  const out=await SC.modelo({pixel_values:new SC.Tensor("float32",px,[1,3,224,224])});
+  const h=out.last_hidden_state.data; // CLS = primeiros 384 valores
+  const v=new Float32Array(384); let norm=0;
+  for(let j=0;j<384;j++){v[j]=h[j]; norm+=v[j]*v[j];}
+  norm=Math.sqrt(norm)||1; for(let j=0;j<384;j++)v[j]/=norm;
+  return v;
+}
+function scClassificar(v){
+  const melhor={};
+  for(const r of SC.refs){
+    let dot=0; for(let j=0;j<384;j++)dot+=v[j]*r.v[j];
+    if(melhor[r.n]===undefined||dot>melhor[r.n])melhor[r.n]=dot;
+  }
+  const scores=[];
+  for(const n in melhor){
+    const p=SC.protos[n]; let dot=0;
+    if(p)for(let j=0;j<384;j++)dot+=v[j]*p[j];
+    scores.push({n:+n,score:0.5*melhor[n]+0.5*dot});
+  }
+  scores.sort((a,b)=>b.score-a.score);
+  return scores.slice(0,3);
+}
+function scMostrar(top){
+  const lista=document.getElementById("scanner-lista");
+  const fraco=!top.length||top[0].score<0.45;
+  lista.innerHTML=(fraco?'<p style="margin:4px 0 10px;color:#fde68a"><strong>Não reconheci com segurança.</strong> Chegue mais perto da folha/flor, melhore a luz e enquadre só a planta. Sugestões fracas:</p>':"")+
+    top.map(t=>{
+      const e=especies.find(x=>x.n===t.n); if(!e)return "";
+      const pct=Math.max(0,Math.round(t.score*100));
+      const mini=e.fotos&&e.fotos[0]?e.fotos[0].mini:"";
+      return `<button class="scan-item" onclick="abrirFicha(${e.n},0)">${mini?`<img src="${mini}" alt="">`:""}<span class="nome"><b>${e.popular}</b><i>${e.cientifico}</i><span class="scan-barra"><div style="width:${pct}%"></div></span></span><span class="pct">${pct}%</span></button>`;
+    }).join("");
+}
+async function scLoop(){
+  while(SC.rodando){
+    if(SC.pausado||!SC.modelo){await new Promise(r=>setTimeout(r,300));continue;}
+    const t0=performance.now();
+    try{
+      const v=await scEmbedding();
+      if(v&&SC.rodando&&!SC.pausado){
+        if(!SC.ema)SC.ema=v;
+        else{let norm=0;for(let j=0;j<384;j++){SC.ema[j]=0.5*SC.ema[j]+0.5*v[j];norm+=SC.ema[j]*SC.ema[j];}norm=Math.sqrt(norm)||1;for(let j=0;j<384;j++)SC.ema[j]/=norm;}
+        scMostrar(scClassificar(SC.ema));
+        scStatus("Lendo ao vivo… última leitura em "+Math.max(1,Math.round((performance.now()-t0)/100)/10)+"s");
+      }
+    }catch(err){scStatus("Erro na leitura: "+(err&&err.message?err.message:err));await new Promise(r=>setTimeout(r,1500));}
+    await new Promise(r=>setTimeout(r,250));
+  }
+}
+async function scAbrir(){
+  const el=document.getElementById("scanner");
+  el.classList.add("aberto"); SC.rodando=true; SC.pausado=false; SC.ema=null;
+  document.getElementById("scanner-pausar").textContent="⏸️ Pausar";
+  try{
+    scStatus("Abrindo a câmera…");
+    SC.stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:"environment"},width:{ideal:1280},height:{ideal:1280}},audio:false});
+    const video=document.getElementById("scanner-video");
+    video.srcObject=SC.stream; await video.play().catch(()=>{});
+    const track=SC.stream.getVideoTracks()[0];
+    const caps=track.getCapabilities?track.getCapabilities():{};
+    document.getElementById("scanner-lanterna").style.display=caps&&caps.torch?"block":"none";
+  }catch(err){
+    scStatus("Não consegui abrir a câmera ("+(err&&err.message?err.message:err)+"). Permita a câmera no navegador ou use Tirar foto / galeria.");
+    return;
+  }
+  try{
+    await scCarregarRefs();
+    await scCarregarModelo();
+  }catch(err){
+    scStatus("Não consegui baixar o reconhecedor. Verifique a internet na primeira abertura e tente de novo.");
+    return;
+  }
+  scLoop();
+}
+function scFechar(){
+  SC.rodando=false;
+  if(SC.stream){SC.stream.getTracks().forEach(t=>t.stop());SC.stream=null;}
+  document.getElementById("scanner").classList.remove("aberto");
+}
+document.getElementById("scanner-btn").onclick=scAbrir;
+document.getElementById("scanner-fechar").onclick=scFechar;
+document.getElementById("scanner-pausar").onclick=e=>{
+  SC.pausado=!SC.pausado; SC.ema=null;
+  e.target.textContent=SC.pausado?"▶️ Continuar":"⏸️ Pausar";
+  if(SC.pausado)scStatus("Leitura pausada — toque numa espécie para ver a ficha.");
+};
+document.getElementById("scanner-lanterna").onclick=async()=>{
+  if(!SC.stream)return;
+  SC.lanterna=!SC.lanterna;
+  try{await SC.stream.getVideoTracks()[0].applyConstraints({advanced:[{torch:SC.lanterna}]});}catch(e){SC.lanterna=false;}
+};
 </script>
 </body>
 </html>
