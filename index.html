@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Identificador de Ervas Daninhas do Canavial</title>
-<meta name="description" content="Catálogo de 70 ervas daninhas do canavial com fotos para identificação por comparação visual.">
+<title>Identificador de Plantas</title>
+<meta name="description" content="Scanner e catálogo de centenas de plantas comuns no Brasil — flores, árvores, frutíferas, horta, medicinais, palmeiras, suculentas, culturas e ervas daninhas do canavial — com fotos para identificação por semelhança.">
 <meta name="theme-color" content="#14532d">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -75,8 +75,8 @@ footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
 </head>
 <body>
 <header>
-<h1>🌿 Ervas Daninhas do Canavial</h1>
-<p>70 espécies · 278 fotos de referência · scanner em tempo real no aparelho</p>
+<h1>🌿 Identificador de Plantas</h1>
+<p id="resumo">Centenas de espécies comuns no Brasil · scanner em tempo real no aparelho</p>
 <nav>
 <button id="tab-identificar" class="ativo">📷 Identificar</button>
 <button id="tab-catalogo">📖 Catálogo</button>
@@ -84,8 +84,8 @@ footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
 </header>
 <main>
 <section id="tela-identificar">
-<div class="aviso"><strong>Como funciona:</strong> tire ou escolha uma foto da planta e compare com as fotos do catálogo abaixo (use ‹ › em cada espécie para trocar a foto de referência), filtrando pelo tipo de folha. Use o <strong>scanner em tempo real</strong> para sugestões automáticas ou compare visualmente com o catálogo. Este guia é só de identificação: não recomenda herbicida nem dose.</div>
-<button id="scanner-btn">📷 Scanner em tempo real — apontar para a erva</button>
+<div class="aviso"><strong>Como funciona:</strong> aponte o <strong>scanner em tempo real</strong> para qualquer planta — flor, árvore, frutífera, horta, medicinal, palmeira, suculenta, cultura ou erva daninha — e ele sugere as espécies mais parecidas do catálogo. Também dá para tirar foto e comparar com o catálogo abaixo, filtrando por categoria. Cobre centenas de espécies comuns no Brasil, não todas as plantas do mundo: é sugestão por semelhança, confirme na ficha. Não recomenda herbicida, dose nem uso medicinal.</div>
+<button id="scanner-btn">📷 Scanner em tempo real — apontar para a planta</button>
 <div class="foto-botoes">
 <div class="foto-btn">📷 Tirar foto<input type="file" accept="image/*" capture="environment" id="input-camera" aria-label="Tirar foto"></div>
 <div class="foto-btn">🖼️ Escolher da galeria<input type="file" accept="image/*" id="input-galeria" aria-label="Escolher da galeria"></div>
@@ -93,27 +93,27 @@ footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
 <div id="minha-foto"><img id="minha-foto-img" alt="Foto da planta que você enviou"><p><strong>Sua foto.</strong> Compare com as espécies abaixo e toque em <strong>“É essa”</strong> na que for igual.</p></div>
 </section>
 <section id="tela-catalogo" class="oculto">
-<div class="aviso">Catálogo completo das 70 espécies. Toque numa espécie para ver a ficha completa.</div>
+<div class="aviso">Catálogo completo: flores, árvores, frutíferas, horta e temperos, medicinais, palmeiras, cactos e suculentas, culturas, folhagens e as ervas daninhas do canavial. Toque numa espécie para ver a ficha completa.</div>
 </section>
 <input class="busca" id="busca" type="search" placeholder="🔎 Buscar por nome popular ou científico…">
+<div class="chips" id="filtros-categoria"></div>
 <div class="chips" id="filtros-grupo"></div>
-<div class="chips" id="filtros-ciclo"></div>
 <p class="contagem" id="contagem"></p>
 <div class="grade" id="grade"></div>
-<footer>Banco com 278 fotos de licença livre (CC0 / CC BY / CC BY-SA) — autor, licença e fonte de cada foto na ficha. As fotos carregam conforme você abre e ficam guardadas no aparelho para uso offline.</footer>
+<footer id="rodape">Fotos de licença livre (CC0 / CC BY / CC BY-SA) — autor, licença e fonte de cada foto na ficha. As fotos carregam conforme você abre e ficam guardadas no aparelho para uso offline.</footer>
 </main>
 
-<div id="scanner" role="dialog" aria-label="Scanner de ervas em tempo real">
+<div id="scanner" role="dialog" aria-label="Scanner de plantas em tempo real">
   <div id="scanner-video-wrap">
     <video id="scanner-video" autoplay playsinline muted></video>
     <div id="scanner-moldura"></div>
-    <div id="scanner-instrucao">Aponte para a erva e chegue perto da folha ou da flor</div>
+    <div id="scanner-instrucao">Aponte para a planta e chegue perto da folha ou da flor</div>
     <div id="scanner-status">Preparando…</div>
   </div>
   <div id="scanner-resultados">
     <h3>Espécies mais parecidas <span style="font-weight:400;color:#bbf7d0">(toque para ver a ficha)</span></h3>
     <div id="scanner-lista"><p style="margin:4px 0;color:#d1fae5">Aguardando a primeira leitura…</p></div>
-    <p id="scanner-aviso">Sugestão por semelhança com as fotos do catálogo — confirme na ficha antes de decidir. Sem recomendação de herbicida ou dose.</p>
+    <p id="scanner-aviso">Sugestão por semelhança entre 564 espécies comuns — flores e suculentas acertam mais; em árvores e palmeiras aproxime da folha, flor ou fruto. Confirme na ficha antes de decidir. Sem recomendação de herbicida, dose ou uso medicinal.</p>
   </div>
   <div id="scanner-botoes">
     <button id="scanner-pausar" class="secundario">⏸️ Pausar</button>
@@ -124,22 +124,25 @@ footer{font-size:12px;color:#6b7c6b;text-align:center;padding:10px}
 <dialog id="ficha-dialog"><div class="ficha" id="ficha"></div></dialog>
 <button id="instalar">📲 Instalar o aplicativo</button>
 <script>
-let especies=[], grupoAtivo="Todos", cicloAtivo="Todos", modo="identificar", fotoCard={}, fichaAtual=null, fotoFicha=0;
+let especies=[], categoriaAtiva="Todas", grupoAtivo="Todos", modo="identificar", fotoCard={}, fichaAtual=null, fotoFicha=0, limiteRender=120;
+const CATEGORIAS=["Todas","Flor ornamental","Árvore","Frutífera","Horta e tempero","Medicinal","Palmeira","Cacto e suculenta","Cultura","Folhagem e jardim","Erva daninha do canavial"];
 function trocarFotoCard(n,d){const e=especies.find(x=>x.n===n);if(!e||!e.fotos)return;fotoCard[n]=((fotoCard[n]||0)+d+e.fotos.length)%e.fotos.length;render();}
 const $=id=>document.getElementById(id);
 const norm=s=>(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function chips(el,valores,ativo,cb){el.innerHTML="";valores.forEach(v=>{const b=document.createElement("button");b.textContent=v;if(v===ativo)b.className="ativo";b.onclick=()=>cb(v);el.appendChild(b);});}
 function renderFiltros(){
-  chips($("filtros-grupo"),["Todos","Folhas estreitas (gramíneas)","Folhas largas","Ciperáceas e outras"],grupoAtivo,v=>{grupoAtivo=v;renderFiltros();render();});
-  chips($("filtros-ciclo"),["Todos","Anual","Perene","Anual/Perene"],cicloAtivo,v=>{cicloAtivo=v;renderFiltros();render();});
+  chips($("filtros-categoria"),CATEGORIAS,categoriaAtiva,v=>{categoriaAtiva=v;grupoAtivo="Todos";limiteRender=120;renderFiltros();render();});
+  const ehErva=categoriaAtiva==="Erva daninha do canavial";
+  $("filtros-grupo").style.display=ehErva?"flex":"none";
+  if(ehErva)chips($("filtros-grupo"),["Todos","Folhas estreitas (gramíneas)","Folhas largas","Ciperáceas e outras"],grupoAtivo,v=>{grupoAtivo=v;limiteRender=120;renderFiltros();render();});
 }
 function render(){
   const q=norm($("busca").value);
-  const lista=especies.filter(e=>(grupoAtivo==="Todos"||e.grupo===grupoAtivo)&&(cicloAtivo==="Todos"||e.ciclo===cicloAtivo)&&(!q||norm(e.popular+" "+e.outros+" "+e.cientifico+" "+e.familia).includes(q)));
+  const lista=especies.filter(e=>(categoriaAtiva==="Todas"||e.categoria===categoriaAtiva)&&(grupoAtivo==="Todos"||e.grupo===grupoAtivo)&&(!q||norm(e.popular+" "+e.outros+" "+e.cientifico+" "+e.familia+" "+e.categoria).includes(q)));
   $("contagem").textContent=lista.length+" espécie(s)";
-  $("grade").innerHTML=lista.map(e=>{const f=e.fotos||[];const i=fotoCard[e.n]||0;return `<div class="card">${f.length?`<div class="foto-wrap"><img loading="lazy" src="${f[i].mini}" alt="${e.popular} — foto ${i+1} de ${f.length}" onclick="abrirFicha(${e.n},${i})">${f.length>1?`<button class="foto-nav ant" aria-label="Foto anterior" onclick="trocarFotoCard(${e.n},-1)">‹</button><button class="foto-nav prox" aria-label="Próxima foto" onclick="trocarFotoCard(${e.n},1)">›</button><span class="foto-cont">📷 ${i+1}/${f.length}</span>`:""}</div>`:`<div class="semfoto">Sem foto licenciada</div>`}
-    <div class="info"><h3>${e.n}. ${e.popular}</h3><div class="cien">${e.cientifico}</div><div class="grupo">${e.grupo} · ${e.ciclo}${f.length?` · ${f.length} foto(s)`:""}</div></div>
-    <button onclick="abrirFicha(${e.n},${i})">${modo==="identificar"?"✅ É essa":"Ver ficha"}</button></div>`}).join("")||"<p>Nenhuma espécie encontrada com esse filtro.</p>";
+  $("grade").innerHTML=lista.slice(0,limiteRender).map(e=>{const f=e.fotos||[];const i=fotoCard[e.n]||0;return `<div class="card">${f.length?`<div class="foto-wrap"><img loading="lazy" src="${f[i].mini}" alt="${e.popular} — foto ${i+1} de ${f.length}" onclick="abrirFicha(${e.n},${i})">${f.length>1?`<button class="foto-nav ant" aria-label="Foto anterior" onclick="trocarFotoCard(${e.n},-1)">‹</button><button class="foto-nav prox" aria-label="Próxima foto" onclick="trocarFotoCard(${e.n},1)">›</button><span class="foto-cont">📷 ${i+1}/${f.length}</span>`:""}</div>`:`<div class="semfoto">Sem foto licenciada</div>`}
+    <div class="info"><h3>${e.n}. ${e.popular}</h3><div class="cien">${e.cientifico}</div><div class="grupo">${e.categoria}${e.grupo&&e.grupo!==e.categoria?` · ${e.grupo}`:""}${e.ciclo&&e.ciclo!=="—"?` · ${e.ciclo}`:""}${f.length?` · ${f.length} foto(s)`:""}</div></div>
+    <button onclick="abrirFicha(${e.n},${i})">${modo==="identificar"?"✅ É essa":"Ver ficha"}</button></div>`}).join("")+(lista.length>limiteRender?`<button style="grid-column:1/-1;padding:14px;border:0;border-radius:12px;background:#14532d;color:#fff;font-weight:800;font-size:16px;cursor:pointer" onclick="limiteRender+=240;render()">Mostrar mais (${lista.length-limiteRender} restantes)</button>`:"")||"<p>Nenhuma espécie encontrada com esse filtro.</p>";
 }
 function abrirFicha(n,i){
   const e=especies.find(x=>x.n===n); if(!e)return;
@@ -154,27 +157,28 @@ function renderFicha(){
   $("ficha").innerHTML=`${atual?`<div class="galeria"><img src="${atual.src}" alt="${e.popular} — foto ${fotoFicha+1} de ${f.length}">${f.length>1?`<button class="foto-nav ant" aria-label="Foto anterior" onclick="trocarFotoFicha(-1)">‹</button><button class="foto-nav prox" aria-label="Próxima foto" onclick="trocarFotoFicha(1)">›</button><span class="foto-cont">foto ${fotoFicha+1} de ${f.length}</span>`:""}</div>${f.length>1?`<div class="minis">${f.map((x,j)=>`<button class="${j===fotoFicha?"ativa":""}" onclick="irFotoFicha(${j})" aria-label="Ver foto ${j+1}"><img loading="lazy" src="${x.mini}" alt=""></button>`).join("")}</div>`:""}`:`<div class="semfoto">Sem foto licenciada</div>`}
   <div class="corpo"><h2>${e.n}. ${e.popular}</h2><div class="cien">${e.cientifico}</div>
   <table>
-  <tr><td>Outros nomes</td><td>${e.outros||"—"}</td></tr>
+  ${e.outros?`<tr><td>Outros nomes</td><td>${e.outros}</td></tr>`:""}
+  <tr><td>Categoria</td><td>${e.categoria||e.grupo}</td></tr>
   <tr><td>Família</td><td>${e.familia}</td></tr>
-  <tr><td>Grupo</td><td>${e.grupo}</td></tr>
-  <tr><td>Ciclo</td><td>${e.ciclo}</td></tr>
+  ${e.grupo&&e.grupo!==e.categoria?`<tr><td>Grupo</td><td>${e.grupo}</td></tr>`:""}
+  ${e.ciclo&&e.ciclo!=="—"?`<tr><td>Ciclo</td><td>${e.ciclo}</td></tr>`:""}
   <tr><td>Observação</td><td>${e.obs||"—"}</td></tr>
   </table>
   ${atual?`<p class="credito">Foto ${fotoFicha+1} de ${f.length}${atual.parte?` · ${atual.parte}`:""}: ${atual.credito}<br><a href="${atual.fonte}" target="_blank" rel="noopener">${atual.fonte}</a></p>`:""}
-  <p class="credito">Identificação por comparação visual. Sem recomendação de herbicida ou dose.</p></div>
+  <p class="credito">Identificação por semelhança visual — confirme antes de decidir. Sem recomendação de herbicida, dose ou uso medicinal.</p></div>
   <button class="fechar" onclick="document.getElementById('ficha-dialog').close()">Fechar</button>`;
 }
 function trocarModo(m){modo=m;$("tab-identificar").classList.toggle("ativo",m==="identificar");$("tab-catalogo").classList.toggle("ativo",m==="catalogo");
   $("tela-identificar").classList.toggle("oculto",m!=="identificar");$("tela-catalogo").classList.toggle("oculto",m!=="catalogo");render();}
 $("tab-identificar").onclick=()=>trocarModo("identificar");
 $("tab-catalogo").onclick=()=>trocarModo("catalogo");
-$("busca").oninput=render;
+$("busca").oninput=()=>{limiteRender=120;render();};
 function mostrarFoto(input){const f=input.files&&input.files[0];if(!f)return;const url=URL.createObjectURL(f);
   $("minha-foto-img").src=url;$("minha-foto").style.display="block";
   $("minha-foto").scrollIntoView({behavior:"smooth",block:"start"});}
 $("input-camera").onchange=e=>mostrarFoto(e.target);
 $("input-galeria").onchange=e=>mostrarFoto(e.target);
-fetch("data.json").then(r=>r.json()).then(d=>{especies=d;renderFiltros();render();})
+fetch("data.json").then(r=>r.json()).then(d=>{especies=d;const tf=d.reduce((a,e)=>a+(e.fotos?e.fotos.length:0),0);$("resumo").textContent=d.length+" espécies · "+tf+" fotos de referência · scanner em tempo real no aparelho";$("rodape").textContent="Banco com "+tf+" fotos de licença livre (CC0 / CC BY / CC BY-SA) — autor, licença e fonte de cada foto na ficha. As fotos carregam conforme você abre e ficam guardadas no aparelho para uso offline.";renderFiltros();render();})
   .catch(()=>{$("grade").innerHTML="<p>Não foi possível carregar o catálogo. Verifique a conexão e recarregue.</p>";});
 // Instalar em um toque
 let promptInstalar=null;
@@ -231,7 +235,7 @@ async function scCarregarModelo(){
         if(p&&p.status==="progress"&&p.total)scStatus("Baixando o reconhecedor… "+Math.round(p.loaded/p.total*100)+"% (só na primeira vez)");
       }
     });
-    scStatus("Reconhecedor pronto. Aponte para a erva…");
+    scStatus("Reconhecedor pronto. Aponte para a planta…");
   }finally{SC.carregando=false;}
 }
 const scCanvas=document.createElement("canvas"); scCanvas.width=scCanvas.height=224;
@@ -270,13 +274,13 @@ function scClassificar(v){
 }
 function scMostrar(top){
   const lista=document.getElementById("scanner-lista");
-  const fraco=!top.length||top[0].score<0.45;
+  const fraco=!top.length||top[0].score<0.55;
   lista.innerHTML=(fraco?'<p style="margin:4px 0 10px;color:#fde68a"><strong>Não reconheci com segurança.</strong> Chegue mais perto da folha/flor, melhore a luz e enquadre só a planta. Sugestões fracas:</p>':"")+
     top.map(t=>{
       const e=especies.find(x=>x.n===t.n); if(!e)return "";
       const pct=Math.max(0,Math.round(t.score*100));
       const mini=e.fotos&&e.fotos[0]?e.fotos[0].mini:"";
-      return `<button class="scan-item" onclick="abrirFicha(${e.n},0)">${mini?`<img src="${mini}" alt="">`:""}<span class="nome"><b>${e.popular}</b><i>${e.cientifico}</i><span class="scan-barra"><div style="width:${pct}%"></div></span></span><span class="pct">${pct}%</span></button>`;
+      return `<button class="scan-item" onclick="abrirFicha(${e.n},0)">${mini?`<img src="${mini}" alt="">`:""}<span class="nome"><b>${e.popular}</b><i>${e.cientifico} · ${e.categoria||e.grupo}</i><span class="scan-barra"><div style="width:${pct}%"></div></span></span><span class="pct">${pct}%</span></button>`;
     }).join("");
 }
 async function scLoop(){
